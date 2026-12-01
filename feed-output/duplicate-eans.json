@@ -44252,6 +44252,30 @@
     ]
   },
   {
+    "ean": "8594193034789",
+    "feeds": [
+      "dafit",
+      "kulturistika"
+    ],
+    "occurrences": 2,
+    "products": [
+      {
+        "feed": "dafit",
+        "ean": "8594193034789",
+        "ean_raw": "8594193034789",
+        "sku": "412816",
+        "name": "Big Boy Pistáciový Vaječňák 220 g"
+      },
+      {
+        "feed": "kulturistika",
+        "ean": "8594193034789",
+        "ean_raw": "8594193034789",
+        "sku": "58637",
+        "name": "Big Boy Pistáciový vaječňák - 220g"
+      }
+    ]
+  },
+  {
     "ean": "8594193035359",
     "feeds": [
       "dafit",

@@ -16068,6 +16068,20 @@
     "feed": "dafit",
     "ean": "",
     "ean_raw": "",
+    "sku": "347155",
+    "name": "AKCE 1+1 Extrifit Elastor 150 cps"
+  },
+  {
+    "feed": "dafit",
+    "ean": "",
+    "ean_raw": "",
+    "sku": "",
+    "name": ""
+  },
+  {
+    "feed": "dafit",
+    "ean": "",
+    "ean_raw": "",
     "sku": "",
     "name": ""
   },
@@ -33603,6 +33617,20 @@
     "feed": "dafit",
     "ean": "",
     "ean_raw": "",
+    "sku": "395425",
+    "name": "AKCE ATP Nutrition 100% Instant Whey 80 CFM 500 g + ZDARMA Šejkr 700 ml"
+  },
+  {
+    "feed": "dafit",
+    "ean": "",
+    "ean_raw": "",
+    "sku": "",
+    "name": ""
+  },
+  {
+    "feed": "dafit",
+    "ean": "",
+    "ean_raw": "",
     "sku": "395442",
     "name": "Čočkýna Smažená Čočka Bio 100 g SLADKÁ"
   },
@@ -43953,6 +43981,13 @@
     "name": ""
   },
   {
+    "feed": "dafit",
+    "ean": "",
+    "ean_raw": "",
+    "sku": "",
+    "name": ""
+  },
+  {
     "feed": "kulturistika",
     "ean": "",
     "ean_raw": "",
@@ -45689,13 +45724,6 @@
     "name": "Weider Premium Whey Protein 500g - vanilková zmrzlina"
   },
   {
-    "feed": "kulturistika",
-    "ean": "",
-    "ean_raw": "",
-    "sku": "58786",
-    "name": "Jihočeské Jerky Vánoční masové potěšení - 17x20g"
-  },
-  {
     "feed": "gymbeam",
     "ean": "",
     "ean_raw": "400808",
@@ -46954,5 +46982,12 @@
     "ean_raw": "",
     "sku": "125886",
     "name": "Winter Arc Starter - GymBeam"
+  },
+  {
+    "feed": "gymbeam",
+    "ean": "",
+    "ean_raw": "218532",
+    "sku": "34837",
+    "name": "Dámské legíny Advanced Olive - GymBeam S"
   }
 ]
