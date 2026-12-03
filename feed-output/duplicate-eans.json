@@ -27510,30 +27510,6 @@
     ]
   },
   {
-    "ean": "810154770656",
-    "feeds": [
-      "gymbeam",
-      "kulturistika"
-    ],
-    "occurrences": 2,
-    "products": [
-      {
-        "feed": "kulturistika",
-        "ean": "810154770656",
-        "ean_raw": "810154770656",
-        "sku": "28021",
-        "name": "Mutant Hardcore BCAA 390g - modrá malina"
-      },
-      {
-        "feed": "gymbeam",
-        "ean": "810154770656",
-        "ean_raw": "810154770656",
-        "sku": "4672",
-        "name": "Mutant Hardcore BCAA - PVL modrá malina"
-      }
-    ]
-  },
-  {
     "ean": "810154770663",
     "feeds": [
       "gymbeam",
