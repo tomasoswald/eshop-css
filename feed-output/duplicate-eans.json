@@ -32596,30 +32596,6 @@
     ]
   },
   {
-    "ean": "8594073177360",
-    "feeds": [
-      "gymbeam",
-      "kulturistika"
-    ],
-    "occurrences": 2,
-    "products": [
-      {
-        "feed": "kulturistika",
-        "ean": "8594073177360",
-        "ean_raw": "8594073177360",
-        "sku": "2740",
-        "name": "Nutrend Deluxe Protein Bar 60g - čokoládový sachr"
-      },
-      {
-        "feed": "gymbeam",
-        "ean": "8594073177360",
-        "ean_raw": "8594073177360",
-        "sku": "3177",
-        "name": "Proteinová tyčinka Deluxe 60 g - Nutrend čokoládový sacher"
-      }
-    ]
-  },
-  {
     "ean": "8594073177377",
     "feeds": [
       "gymbeam",
