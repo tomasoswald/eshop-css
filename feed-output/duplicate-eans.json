@@ -1734,30 +1734,6 @@
     ]
   },
   {
-    "ean": "799439599192",
-    "feeds": [
-      "dafit",
-      "gymbeam"
-    ],
-    "occurrences": 2,
-    "products": [
-      {
-        "feed": "dafit",
-        "ean": "799439599192",
-        "ean_raw": "799439599192",
-        "sku": "339587",
-        "name": "JNX Sports The Curse Skull Shaker black 700 ml"
-      },
-      {
-        "feed": "gymbeam",
-        "ean": "799439599192",
-        "ean_raw": "799439599192",
-        "sku": "50710",
-        "name": "Šejkr The Skull Black 700 ml - JNX Sports černá"
-      }
-    ]
-  },
-  {
     "ean": "811662029489",
     "feeds": [
       "dafit",
@@ -1874,30 +1850,6 @@
         "ean_raw": "8594159531895",
         "sku": "45049",
         "name": "Arginin - Amix 360 kaps."
-      }
-    ]
-  },
-  {
-    "ean": "8594159532687",
-    "feeds": [
-      "dafit",
-      "gymbeam"
-    ],
-    "occurrences": 2,
-    "products": [
-      {
-        "feed": "dafit",
-        "ean": "8594159532687",
-        "ean_raw": "8594159532687",
-        "sku": "374898",
-        "name": "Amix Diosgen 100 cps"
-      },
-      {
-        "feed": "gymbeam",
-        "ean": "8594159532687",
-        "ean_raw": "8594159532687",
-        "sku": "8046",
-        "name": "Diosgen Stimulátor - Amix bez příchuti 100 kaps."
       }
     ]
   },
