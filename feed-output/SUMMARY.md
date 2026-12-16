@@ -1,6 +1,6 @@
 # Fitnessio feed audit
 
-- Unique EANs: 14417
-- Duplicate EAN groups: 86
-- Products without EAN: 6381
-- Feed errors: 1
+- Unique EANs: 22490
+- Duplicate EAN groups: 2311
+- Products without EAN: 6680
+- Feed errors: 0
