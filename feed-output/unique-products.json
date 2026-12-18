@@ -716,32 +716,10 @@
   },
   {
     "feed": "gymbeam",
-    "ean": "192007029341",
-    "ean_raw": "192007029341",
-    "sku": "80593",
-    "name": "Pánské Tričko Tech 2.0 1/2 Zip Black - Under Armour černá L",
-    "feeds": [
-      "gymbeam"
-    ],
-    "occurrences": 1
-  },
-  {
-    "feed": "gymbeam",
     "ean": "192007029358",
     "ean_raw": "192007029358",
     "sku": "80596",
     "name": "Pánské Tričko Tech 2.0 1/2 Zip Black - Under Armour černá M",
-    "feeds": [
-      "gymbeam"
-    ],
-    "occurrences": 1
-  },
-  {
-    "feed": "gymbeam",
-    "ean": "192007030484",
-    "ean_raw": "192007030484",
-    "sku": "80587",
-    "name": "Pánské Tričko Tech 2.0 1/2 Zip Black - Under Armour černá XXL",
     "feeds": [
       "gymbeam"
     ],
@@ -1882,17 +1860,6 @@
   },
   {
     "feed": "gymbeam",
-    "ean": "196040297439",
-    "ean_raw": "196040297439",
-    "sku": "77866",
-    "name": "Kšiltovka Men‘s Blitzing Red - Under Armour červená S/M",
-    "feeds": [
-      "gymbeam"
-    ],
-    "occurrences": 1
-  },
-  {
-    "feed": "gymbeam",
     "ean": "196040297453",
     "ean_raw": "196040297453",
     "sku": "77863",
@@ -2293,17 +2260,6 @@
     "ean_raw": "196885435805",
     "sku": "86905",
     "name": "Tričko HW RECORD BREAKERS SS Šedé - Under Armour šedá M",
-    "feeds": [
-      "gymbeam"
-    ],
-    "occurrences": 1
-  },
-  {
-    "feed": "gymbeam",
-    "ean": "196885455315",
-    "ean_raw": "196885455315",
-    "sku": "102610",
-    "name": "Tílko SPORTSTYLE LOGO TANK White - Under Armour bílá L",
     "feeds": [
       "gymbeam"
     ],
@@ -3547,6 +3503,17 @@
     "ean_raw": "197777470232",
     "sku": "96475",
     "name": "Dámský top HeatGear Rib 1/4 Zip LS Black - Under Armour černá XL",
+    "feeds": [
+      "gymbeam"
+    ],
+    "occurrences": 1
+  },
+  {
+    "feed": "gymbeam",
+    "ean": "197777470478",
+    "ean_raw": "197777470478",
+    "sku": "96541",
+    "name": "Dámské legíny HeatGear Rib Legging Black - Under Armour černá XS",
     "feeds": [
       "gymbeam"
     ],
@@ -10671,17 +10638,6 @@
   },
   {
     "feed": "gymbeam",
-    "ean": "4260495460949",
-    "ean_raw": "4260495460949",
-    "sku": "56632",
-    "name": "BCAA Tabs - Mammut Nutrition",
-    "feeds": [
-      "gymbeam"
-    ],
-    "occurrences": 1
-  },
-  {
-    "feed": "gymbeam",
     "ean": "4260495462608",
     "ean_raw": "4260495462608",
     "sku": "56734",
@@ -10719,17 +10675,6 @@
     "ean_raw": "4260558439271",
     "sku": "95551",
     "name": "Fitness pás Evolution White - Climaqx bílá XL",
-    "feeds": [
-      "gymbeam"
-    ],
-    "occurrences": 1
-  },
-  {
-    "feed": "gymbeam",
-    "ean": "4260634546725",
-    "ean_raw": "4260634546725",
-    "sku": "63622",
-    "name": "Trhačky maskáčovo-olivové - C.P. Sports multicolor",
     "feeds": [
       "gymbeam"
     ],
@@ -17374,9 +17319,10 @@
     "sku": "409957",
     "name": "Optimum Nutrition Electrolyte Powder orange 264 g",
     "feeds": [
-      "dafit"
+      "dafit",
+      "gymbeam"
     ],
-    "occurrences": 1
+    "occurrences": 2
   },
   {
     "feed": "gymbeam",
@@ -33421,17 +33367,6 @@
   },
   {
     "feed": "dafit",
-    "ean": "710497426411",
-    "ean_raw": "710497426411",
-    "sku": "399882",
-    "name": "Čočkýna Smažená Čočka Bio zázvor 40 g",
-    "feeds": [
-      "dafit"
-    ],
-    "occurrences": 1
-  },
-  {
-    "feed": "dafit",
     "ean": "710497426428",
     "ean_raw": "710497426428",
     "sku": "400506",
@@ -40717,6 +40652,17 @@
   },
   {
     "feed": "gymbeam",
+    "ean": "8586022211249",
+    "ean_raw": "8586022211249",
+    "sku": "43912",
+    "name": "Vlašské ořechy - GymBeam",
+    "feeds": [
+      "gymbeam"
+    ],
+    "occurrences": 1
+  },
+  {
+    "feed": "gymbeam",
     "ean": "8586022211256",
     "ean_raw": "8586022211256",
     "sku": "43918",
@@ -46100,6 +46046,17 @@
     "ean_raw": "8586022217715-3",
     "sku": "126581",
     "name": "Loupané pistácie - GymBeam",
+    "feeds": [
+      "gymbeam"
+    ],
+    "occurrences": 1
+  },
+  {
+    "feed": "gymbeam",
+    "ean": "8586022217722",
+    "ean_raw": "8586022217722",
+    "sku": "64363",
+    "name": "Vlašské ořechy - GymBeam",
     "feeds": [
       "gymbeam"
     ],
@@ -51937,17 +51894,6 @@
   },
   {
     "feed": "gymbeam",
-    "ean": "8586024626799",
-    "ean_raw": "8586024626799",
-    "sku": "80389",
-    "name": "Dámské legíny Limitless Eucalypt - GymBeam zelená XXL",
-    "feeds": [
-      "gymbeam"
-    ],
-    "occurrences": 1
-  },
-  {
-    "feed": "gymbeam",
     "ean": "8586024626805",
     "ean_raw": "8586024626805",
     "sku": "80392",
@@ -53976,17 +53922,6 @@
     "ean_raw": "8586025601153",
     "sku": "67921",
     "name": "Kardigan Hoodie Plum - STRIX fialová XXL",
-    "feeds": [
-      "gymbeam"
-    ],
-    "occurrences": 1
-  },
-  {
-    "feed": "gymbeam",
-    "ean": "8586025601184",
-    "ean_raw": "8586025601184",
-    "sku": "75877",
-    "name": "Mikina ALPHA Černá - STRIX černá S",
     "feeds": [
       "gymbeam"
     ],
@@ -57935,7 +57870,7 @@
     "ean": "8586025609036",
     "ean_raw": "8586025609036",
     "sku": "48301",
-    "name": "Kalhotky Briefs 3Pack Černá - GymBeam černá XS",
+    "name": "Kalhotky Briefs 3Pack Černá - GymBeam černá XS - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -57946,7 +57881,7 @@
     "ean": "8586025609043",
     "ean_raw": "8586025609043",
     "sku": "48304",
-    "name": "Kalhotky Briefs 3Pack Černá - GymBeam černá S",
+    "name": "Kalhotky Briefs 3Pack Černá - GymBeam černá S - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -57957,7 +57892,7 @@
     "ean": "8586025609050",
     "ean_raw": "8586025609050",
     "sku": "48307",
-    "name": "Kalhotky Briefs 3Pack Černá - GymBeam černá M",
+    "name": "Kalhotky Briefs 3Pack Černá - GymBeam černá M - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -57968,7 +57903,7 @@
     "ean": "8586025609067",
     "ean_raw": "8586025609067",
     "sku": "48310",
-    "name": "Kalhotky Briefs 3Pack Černá - GymBeam černá L",
+    "name": "Kalhotky Briefs 3Pack Černá - GymBeam černá L - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -57979,7 +57914,7 @@
     "ean": "8586025609074",
     "ean_raw": "8586025609074",
     "sku": "48313",
-    "name": "Kalhotky Briefs 3Pack Černá - GymBeam černá XL",
+    "name": "Kalhotky Briefs 3Pack Černá - GymBeam černá XL - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -57990,7 +57925,7 @@
     "ean": "8586025609081",
     "ean_raw": "8586025609081",
     "sku": "79909",
-    "name": "Kalhotky Briefs 3Pack Černá - GymBeam černá XXL",
+    "name": "Kalhotky Briefs 3Pack Černá - GymBeam černá XXL - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -58001,7 +57936,7 @@
     "ean": "8586025609098",
     "ean_raw": "8586025609098",
     "sku": "62638",
-    "name": "Kalhotky Briefs 3Pack Šedá - GymBeam šedá XS",
+    "name": "Kalhotky Briefs 3Pack Šedá - GymBeam šedá XS - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -58012,7 +57947,7 @@
     "ean": "8586025609104",
     "ean_raw": "8586025609104",
     "sku": "62641",
-    "name": "Kalhotky Briefs 3Pack Šedá - GymBeam šedá S",
+    "name": "Kalhotky Briefs 3Pack Šedá - GymBeam šedá S - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -58023,7 +57958,7 @@
     "ean": "8586025609111",
     "ean_raw": "8586025609111",
     "sku": "62644",
-    "name": "Kalhotky Briefs 3Pack Šedá - GymBeam šedá M",
+    "name": "Kalhotky Briefs 3Pack Šedá - GymBeam šedá M - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -58034,7 +57969,7 @@
     "ean": "8586025609128",
     "ean_raw": "8586025609128",
     "sku": "62647",
-    "name": "Kalhotky Briefs 3Pack Šedá - GymBeam šedá L",
+    "name": "Kalhotky Briefs 3Pack Šedá - GymBeam šedá L - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -58045,7 +57980,7 @@
     "ean": "8586025609135",
     "ean_raw": "8586025609135",
     "sku": "62650",
-    "name": "Kalhotky Briefs 3Pack Šedá - GymBeam šedá XL",
+    "name": "Kalhotky Briefs 3Pack Šedá - GymBeam šedá XL - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -58056,7 +57991,7 @@
     "ean": "8586025609142",
     "ean_raw": "8586025609142",
     "sku": "79912",
-    "name": "Kalhotky Briefs 3Pack Šedá - GymBeam šedá XXL",
+    "name": "Kalhotky Briefs 3Pack Šedá - GymBeam šedá XXL - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -58100,7 +58035,7 @@
     "ean": "8586025609241",
     "ean_raw": "8586025609241",
     "sku": "79312",
-    "name": "Kalhotky Briefs 3Pack Royal Blue - GymBeam modrá XS",
+    "name": "Kalhotky Briefs 3Pack Royal Blue - GymBeam modrá XS - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -58111,7 +58046,7 @@
     "ean": "8586025609258",
     "ean_raw": "8586025609258",
     "sku": "79309",
-    "name": "Kalhotky Briefs 3Pack Royal Blue - GymBeam modrá S",
+    "name": "Kalhotky Briefs 3Pack Royal Blue - GymBeam modrá S - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -58122,7 +58057,7 @@
     "ean": "8586025609265",
     "ean_raw": "8586025609265",
     "sku": "79306",
-    "name": "Kalhotky Briefs 3Pack Royal Blue - GymBeam modrá M",
+    "name": "Kalhotky Briefs 3Pack Royal Blue - GymBeam modrá M - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -58133,7 +58068,7 @@
     "ean": "8586025609272",
     "ean_raw": "8586025609272",
     "sku": "79303",
-    "name": "Kalhotky Briefs 3Pack Royal Blue - GymBeam modrá L",
+    "name": "Kalhotky Briefs 3Pack Royal Blue - GymBeam modrá L - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -58144,7 +58079,7 @@
     "ean": "8586025609289",
     "ean_raw": "8586025609289",
     "sku": "79300",
-    "name": "Kalhotky Briefs 3Pack Royal Blue - GymBeam modrá XL",
+    "name": "Kalhotky Briefs 3Pack Royal Blue - GymBeam modrá XL - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -58155,7 +58090,7 @@
     "ean": "8586025609296",
     "ean_raw": "8586025609296",
     "sku": "79297",
-    "name": "Kalhotky Briefs 3Pack Royal Blue - GymBeam modrá XXL",
+    "name": "Kalhotky Briefs 3Pack Royal Blue - GymBeam modrá XXL - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -58166,7 +58101,7 @@
     "ean": "8586025609302",
     "ean_raw": "8586025609302",
     "sku": "79249",
-    "name": "Kalhotky Briefs 3Pack Strawberry Red - GymBeam oranžová XS",
+    "name": "Kalhotky Briefs 3Pack Strawberry Red - GymBeam oranžová XS - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -58177,7 +58112,7 @@
     "ean": "8586025609319",
     "ean_raw": "8586025609319",
     "sku": "79246",
-    "name": "Kalhotky Briefs 3Pack Strawberry Red - GymBeam oranžová S",
+    "name": "Kalhotky Briefs 3Pack Strawberry Red - GymBeam oranžová S - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -58188,7 +58123,7 @@
     "ean": "8586025609326",
     "ean_raw": "8586025609326",
     "sku": "79243",
-    "name": "Kalhotky Briefs 3Pack Strawberry Red - GymBeam oranžová M",
+    "name": "Kalhotky Briefs 3Pack Strawberry Red - GymBeam oranžová M - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -58199,7 +58134,7 @@
     "ean": "8586025609333",
     "ean_raw": "8586025609333",
     "sku": "79240",
-    "name": "Kalhotky Briefs 3Pack Strawberry Red - GymBeam oranžová L",
+    "name": "Kalhotky Briefs 3Pack Strawberry Red - GymBeam oranžová L - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -58210,7 +58145,7 @@
     "ean": "8586025609340",
     "ean_raw": "8586025609340",
     "sku": "79237",
-    "name": "Kalhotky Briefs 3Pack Strawberry Red - GymBeam oranžová XL",
+    "name": "Kalhotky Briefs 3Pack Strawberry Red - GymBeam oranžová XL - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -58221,7 +58156,7 @@
     "ean": "8586025609357",
     "ean_raw": "8586025609357",
     "sku": "79234",
-    "name": "Kalhotky Briefs 3Pack Strawberry Red - GymBeam oranžová XXL",
+    "name": "Kalhotky Briefs 3Pack Strawberry Red - GymBeam oranžová XXL - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -58232,7 +58167,7 @@
     "ean": "8586025609364",
     "ean_raw": "8586025609364",
     "sku": "62620",
-    "name": "Kalhotky Briefs 3Pack White - GymBeam bílá XS",
+    "name": "Kalhotky Briefs 3Pack White - GymBeam bílá XS - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -58243,7 +58178,7 @@
     "ean": "8586025609371",
     "ean_raw": "8586025609371",
     "sku": "62623",
-    "name": "Kalhotky Briefs 3Pack White - GymBeam bílá S",
+    "name": "Kalhotky Briefs 3Pack White - GymBeam bílá S - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -58254,7 +58189,7 @@
     "ean": "8586025609388",
     "ean_raw": "8586025609388",
     "sku": "62626",
-    "name": "Kalhotky Briefs 3Pack White - GymBeam bílá M",
+    "name": "Kalhotky Briefs 3Pack White - GymBeam bílá M - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -58265,7 +58200,7 @@
     "ean": "8586025609395",
     "ean_raw": "8586025609395",
     "sku": "62629",
-    "name": "Kalhotky Briefs 3Pack White - GymBeam bílá L",
+    "name": "Kalhotky Briefs 3Pack White - GymBeam bílá L - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -58276,7 +58211,7 @@
     "ean": "8586025609401",
     "ean_raw": "8586025609401",
     "sku": "62632",
-    "name": "Kalhotky Briefs 3Pack White - GymBeam bílá XL",
+    "name": "Kalhotky Briefs 3Pack White - GymBeam bílá XL - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -58287,7 +58222,7 @@
     "ean": "8586025609418",
     "ean_raw": "8586025609418",
     "sku": "79915",
-    "name": "Kalhotky Briefs 3Pack White - GymBeam bílá XXL",
+    "name": "Kalhotky Briefs 3Pack White - GymBeam bílá XXL - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -58298,7 +58233,7 @@
     "ean": "8586025609449",
     "ean_raw": "8586025609449",
     "sku": "62494",
-    "name": "Pánské boxerky Essentials 3Pack Black - GymBeam černá S",
+    "name": "Pánské boxerky Essentials 3Pack Black - GymBeam černá S - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -58309,7 +58244,7 @@
     "ean": "8586025609456",
     "ean_raw": "8586025609456",
     "sku": "62497",
-    "name": "Pánské boxerky Essentials 3Pack Black - GymBeam černá M",
+    "name": "Pánské boxerky Essentials 3Pack Black - GymBeam černá M - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -58320,7 +58255,7 @@
     "ean": "8586025609463",
     "ean_raw": "8586025609463",
     "sku": "62500",
-    "name": "Pánské boxerky Essentials 3Pack Black - GymBeam černá L",
+    "name": "Pánské boxerky Essentials 3Pack Black - GymBeam černá L - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -58331,7 +58266,7 @@
     "ean": "8586025609470",
     "ean_raw": "8586025609470",
     "sku": "62503",
-    "name": "Pánské boxerky Essentials 3Pack Black - GymBeam černá XL",
+    "name": "Pánské boxerky Essentials 3Pack Black - GymBeam černá XL - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -58342,7 +58277,7 @@
     "ean": "8586025609487",
     "ean_raw": "8586025609487",
     "sku": "62506",
-    "name": "Pánské boxerky Essentials 3Pack Black - GymBeam černá XXL",
+    "name": "Pánské boxerky Essentials 3Pack Black - GymBeam černá XXL - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -58353,7 +58288,7 @@
     "ean": "8586025609494",
     "ean_raw": "8586025609494",
     "sku": "79930",
-    "name": "Pánské boxerky Essentials 3Pack Black - GymBeam černá XXXL",
+    "name": "Pánské boxerky Essentials 3Pack Black - GymBeam černá XXXL - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -59274,17 +59209,6 @@
   },
   {
     "feed": "gymbeam",
-    "ean": "8586025612579",
-    "ean_raw": "8586025612579",
-    "sku": "83173",
-    "name": "Dámská mikina Serenity Ivory - BeastPink cream L",
-    "feeds": [
-      "gymbeam"
-    ],
-    "occurrences": 1
-  },
-  {
-    "feed": "gymbeam",
     "ean": "8586025612593",
     "ean_raw": "8586025612593",
     "sku": "83167",
@@ -59703,28 +59627,6 @@
   },
   {
     "feed": "gymbeam",
-    "ean": "8586025614061",
-    "ean_raw": "8586025614061",
-    "sku": "85612",
-    "name": "Zimní čepice Beanie Ivory - BeastPink cream UNI",
-    "feeds": [
-      "gymbeam"
-    ],
-    "occurrences": 1
-  },
-  {
-    "feed": "gymbeam",
-    "ean": "8586025614085",
-    "ean_raw": "8586025614085",
-    "sku": "85636",
-    "name": "Zimní čepice Beanie Olivine - BeastPink zelená UNI",
-    "feeds": [
-      "gymbeam"
-    ],
-    "occurrences": 1
-  },
-  {
-    "feed": "gymbeam",
     "ean": "8586025614634",
     "ean_raw": "8586025614634",
     "sku": "67102",
@@ -59916,17 +59818,6 @@
     "ean_raw": "8586025615464",
     "sku": "85963",
     "name": "Protein ASAP True Whey - GymBeam čokoláda",
-    "feeds": [
-      "gymbeam"
-    ],
-    "occurrences": 1
-  },
-  {
-    "feed": "gymbeam",
-    "ean": "8586025615471",
-    "ean_raw": "8586025615471",
-    "sku": "85972",
-    "name": "Protein ASAP True Whey - GymBeam jahoda",
     "feeds": [
       "gymbeam"
     ],
@@ -60649,17 +60540,6 @@
   },
   {
     "feed": "gymbeam",
-    "ean": "8586025616911",
-    "ean_raw": "8586025616911",
-    "sku": "76600",
-    "name": "Mikina Limitless Hoodie Eucalypt - GymBeam zelená L",
-    "feeds": [
-      "gymbeam"
-    ],
-    "occurrences": 1
-  },
-  {
-    "feed": "gymbeam",
     "ean": "8586025616928",
     "ean_raw": "8586025616928",
     "sku": "76597",
@@ -60686,17 +60566,6 @@
     "ean_raw": "8586025616942",
     "sku": "80659",
     "name": "Mikina Limitless Hoodie Eucalypt - GymBeam zelená XXXL",
-    "feeds": [
-      "gymbeam"
-    ],
-    "occurrences": 1
-  },
-  {
-    "feed": "gymbeam",
-    "ean": "8586025616973",
-    "ean_raw": "8586025616973",
-    "sku": "76567",
-    "name": "Mikina Limitless Hoodie Hot Red - GymBeam červená L",
     "feeds": [
       "gymbeam"
     ],
@@ -64653,6 +64522,17 @@
   },
   {
     "feed": "gymbeam",
+    "ean": "8586025621113",
+    "ean_raw": "8586025621113",
+    "sku": "29029",
+    "name": "Tepláky Urban Black - GymBeam černá XL",
+    "feeds": [
+      "gymbeam"
+    ],
+    "occurrences": 1
+  },
+  {
+    "feed": "gymbeam",
     "ean": "8586025621236",
     "ean_raw": "8586025621236",
     "sku": "5738",
@@ -64700,7 +64580,7 @@
     "ean": "8586025621298",
     "ean_raw": "8586025621298",
     "sku": "62572",
-    "name": "Pánské boxerky Essentials 3Pack Grey - GymBeam šedá S",
+    "name": "Pánské boxerky Essentials 3Pack Grey - GymBeam šedá S - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -64711,7 +64591,7 @@
     "ean": "8586025621304",
     "ean_raw": "8586025621304",
     "sku": "62575",
-    "name": "Pánské boxerky Essentials 3Pack Grey - GymBeam šedá M",
+    "name": "Pánské boxerky Essentials 3Pack Grey - GymBeam šedá M - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -64722,7 +64602,7 @@
     "ean": "8586025621311",
     "ean_raw": "8586025621311",
     "sku": "62578",
-    "name": "Pánské boxerky Essentials 3Pack Grey - GymBeam šedá L",
+    "name": "Pánské boxerky Essentials 3Pack Grey - GymBeam šedá L - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -64733,7 +64613,7 @@
     "ean": "8586025621328",
     "ean_raw": "8586025621328",
     "sku": "62581",
-    "name": "Pánské boxerky Essentials 3Pack Grey - GymBeam šedá XL",
+    "name": "Pánské boxerky Essentials 3Pack Grey - GymBeam šedá XL - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -64744,7 +64624,7 @@
     "ean": "8586025621335",
     "ean_raw": "8586025621335",
     "sku": "62584",
-    "name": "Pánské boxerky Essentials 3Pack Grey - GymBeam šedá XXL",
+    "name": "Pánské boxerky Essentials 3Pack Grey - GymBeam šedá XXL - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -64755,7 +64635,7 @@
     "ean": "8586025621342",
     "ean_raw": "8586025621342",
     "sku": "79933",
-    "name": "Pánské boxerky Essentials 3Pack Grey - GymBeam šedá XXXL",
+    "name": "Pánské boxerky Essentials 3Pack Grey - GymBeam šedá XXXL - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -64766,7 +64646,7 @@
     "ean": "8586025621359",
     "ean_raw": "8586025621359",
     "sku": "79573",
-    "name": "Pánské boxerky Essentials 3Pack Navy - GymBeam modrá S",
+    "name": "Pánské boxerky Essentials 3Pack Navy - GymBeam modrá S - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -64777,7 +64657,7 @@
     "ean": "8586025621366",
     "ean_raw": "8586025621366",
     "sku": "79570",
-    "name": "Pánské boxerky Essentials 3Pack Navy - GymBeam modrá M",
+    "name": "Pánské boxerky Essentials 3Pack Navy - GymBeam modrá M - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -64788,7 +64668,7 @@
     "ean": "8586025621373",
     "ean_raw": "8586025621373",
     "sku": "79567",
-    "name": "Pánské boxerky Essentials 3Pack Navy - GymBeam modrá L",
+    "name": "Pánské boxerky Essentials 3Pack Navy - GymBeam modrá L - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -64799,7 +64679,7 @@
     "ean": "8586025621380",
     "ean_raw": "8586025621380",
     "sku": "79564",
-    "name": "Pánské boxerky Essentials 3Pack Navy - GymBeam modrá XL",
+    "name": "Pánské boxerky Essentials 3Pack Navy - GymBeam modrá XL - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -64810,7 +64690,7 @@
     "ean": "8586025621397",
     "ean_raw": "8586025621397",
     "sku": "79561",
-    "name": "Pánské boxerky Essentials 3Pack Navy - GymBeam modrá XXL",
+    "name": "Pánské boxerky Essentials 3Pack Navy - GymBeam modrá XXL - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -64821,7 +64701,7 @@
     "ean": "8586025621403",
     "ean_raw": "8586025621403",
     "sku": "79558",
-    "name": "Pánské boxerky Essentials 3Pack Navy - GymBeam modrá XXXL",
+    "name": "Pánské boxerky Essentials 3Pack Navy - GymBeam modrá XXXL - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -64832,7 +64712,7 @@
     "ean": "8586025621472",
     "ean_raw": "8586025621472",
     "sku": "62524",
-    "name": "Pánské boxerky Essentials 3Pack White - GymBeam bílá S",
+    "name": "Pánské boxerky Essentials 3Pack White - GymBeam bílá S - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -64843,7 +64723,7 @@
     "ean": "8586025621489",
     "ean_raw": "8586025621489",
     "sku": "62527",
-    "name": "Pánské boxerky Essentials 3Pack White - GymBeam bílá M",
+    "name": "Pánské boxerky Essentials 3Pack White - GymBeam bílá M - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -64854,7 +64734,7 @@
     "ean": "8586025621496",
     "ean_raw": "8586025621496",
     "sku": "62530",
-    "name": "Pánské boxerky Essentials 3Pack White - GymBeam bílá L",
+    "name": "Pánské boxerky Essentials 3Pack White - GymBeam bílá L - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -64865,7 +64745,7 @@
     "ean": "8586025621502",
     "ean_raw": "8586025621502",
     "sku": "62533",
-    "name": "Pánské boxerky Essentials 3Pack White - GymBeam bílá XL",
+    "name": "Pánské boxerky Essentials 3Pack White - GymBeam bílá XL - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -64876,7 +64756,7 @@
     "ean": "8586025621519",
     "ean_raw": "8586025621519",
     "sku": "62536",
-    "name": "Pánské boxerky Essentials 3Pack White - GymBeam bílá XXL",
+    "name": "Pánské boxerky Essentials 3Pack White - GymBeam bílá XXL - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -64887,7 +64767,7 @@
     "ean": "8586025621526",
     "ean_raw": "8586025621526",
     "sku": "79927",
-    "name": "Pánské boxerky Essentials 3Pack White - GymBeam bílá XXXL",
+    "name": "Pánské boxerky Essentials 3Pack White - GymBeam bílá XXXL - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -65236,17 +65116,6 @@
   },
   {
     "feed": "gymbeam",
-    "ean": "8586025621878",
-    "ean_raw": "8586025621878",
-    "sku": "88783",
-    "name": "Dámské legíny Simple Rouge Red - GymBeam červená S",
-    "feeds": [
-      "gymbeam"
-    ],
-    "occurrences": 1
-  },
-  {
-    "feed": "gymbeam",
     "ean": "8586025621915",
     "ean_raw": "8586025621915",
     "sku": "5742",
@@ -65328,17 +65197,6 @@
     "ean_raw": "8586025621991",
     "sku": "88183",
     "name": "Sportovní podprsenka Simple Steel Grey - GymBeam modrá XL",
-    "feeds": [
-      "gymbeam"
-    ],
-    "occurrences": 1
-  },
-  {
-    "feed": "gymbeam",
-    "ean": "8586025622011",
-    "ean_raw": "8586025622011",
-    "sku": "88174",
-    "name": "Sportovní podprsenka Simple Rouge Red - GymBeam červená M",
     "feeds": [
       "gymbeam"
     ],
@@ -65955,17 +65813,6 @@
     "ean_raw": "8586025622684",
     "sku": "31201",
     "name": "Pánské Šortky 2v1 Black Grey - GymBeam černá XXL",
-    "feeds": [
-      "gymbeam"
-    ],
-    "occurrences": 1
-  },
-  {
-    "feed": "gymbeam",
-    "ean": "8586025622691",
-    "ean_raw": "8586025622691",
-    "sku": "49390",
-    "name": "Dámská Mikina Athlete Military Green - GymBeam zelená L",
     "feeds": [
       "gymbeam"
     ],
@@ -67458,17 +67305,6 @@
   },
   {
     "feed": "gymbeam",
-    "ean": "8586025624602",
-    "ean_raw": "8586025624602",
-    "sku": "86365",
-    "name": "Termohrnek 500 ml Pink - BeastPink růžová",
-    "feeds": [
-      "gymbeam"
-    ],
-    "occurrences": 1
-  },
-  {
-    "feed": "gymbeam",
     "ean": "8586025624886",
     "ean_raw": "8586025624886",
     "sku": "87010",
@@ -68231,7 +68067,7 @@
     "ean": "8586025628464",
     "ean_raw": "8586025628464",
     "sku": "96361",
-    "name": "Ponožky 3/4 Socks 3Pack White - GymBeam bílá S",
+    "name": "Ponožky 3/4 Socks 3Pack White - GymBeam bílá S - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -68242,7 +68078,7 @@
     "ean": "8586025628471",
     "ean_raw": "8586025628471",
     "sku": "96358",
-    "name": "Ponožky 3/4 Socks 3Pack White - GymBeam bílá M",
+    "name": "Ponožky 3/4 Socks 3Pack White - GymBeam bílá M - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -68253,7 +68089,7 @@
     "ean": "8586025628488",
     "ean_raw": "8586025628488",
     "sku": "96355",
-    "name": "Ponožky 3/4 Socks 3Pack White - GymBeam bílá L",
+    "name": "Ponožky 3/4 Socks 3Pack White - GymBeam bílá L - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -68264,7 +68100,7 @@
     "ean": "8586025628495",
     "ean_raw": "8586025628495",
     "sku": "96352",
-    "name": "Ponožky 3/4 Socks 3Pack White - GymBeam bílá XL",
+    "name": "Ponožky 3/4 Socks 3Pack White - GymBeam bílá XL - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -68275,7 +68111,7 @@
     "ean": "8586025628501",
     "ean_raw": "8586025628501",
     "sku": "96373",
-    "name": "Ponožky 3/4 Socks 3Pack Black - GymBeam černá S",
+    "name": "Ponožky 3/4 Socks 3Pack Black - GymBeam černá S - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -68286,7 +68122,7 @@
     "ean": "8586025628518",
     "ean_raw": "8586025628518",
     "sku": "96370",
-    "name": "Ponožky 3/4 Socks 3Pack Black - GymBeam černá M",
+    "name": "Ponožky 3/4 Socks 3Pack Black - GymBeam černá M - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -68297,7 +68133,7 @@
     "ean": "8586025628525",
     "ean_raw": "8586025628525",
     "sku": "96367",
-    "name": "Ponožky 3/4 Socks 3Pack Black - GymBeam černá L",
+    "name": "Ponožky 3/4 Socks 3Pack Black - GymBeam černá L - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -68308,7 +68144,7 @@
     "ean": "8586025628532",
     "ean_raw": "8586025628532",
     "sku": "96364",
-    "name": "Ponožky 3/4 Socks 3Pack Black - GymBeam černá XL",
+    "name": "Ponožky 3/4 Socks 3Pack Black - GymBeam černá XL - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -68319,7 +68155,7 @@
     "ean": "8586025628549",
     "ean_raw": "8586025628549",
     "sku": "96385",
-    "name": "Ponožky 3/4 Socks 3Pack Grey - GymBeam šedá S",
+    "name": "Ponožky 3/4 Socks 3Pack Grey - GymBeam šedá S - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -68330,7 +68166,7 @@
     "ean": "8586025628556",
     "ean_raw": "8586025628556",
     "sku": "96382",
-    "name": "Ponožky 3/4 Socks 3Pack Grey - GymBeam šedá M",
+    "name": "Ponožky 3/4 Socks 3Pack Grey - GymBeam šedá M - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -68341,7 +68177,7 @@
     "ean": "8586025628563",
     "ean_raw": "8586025628563",
     "sku": "96379",
-    "name": "Ponožky 3/4 Socks 3Pack Grey - GymBeam šedá L",
+    "name": "Ponožky 3/4 Socks 3Pack Grey - GymBeam šedá L - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -68352,7 +68188,7 @@
     "ean": "8586025628570",
     "ean_raw": "8586025628570",
     "sku": "96376",
-    "name": "Ponožky 3/4 Socks 3Pack Grey - GymBeam šedá XL",
+    "name": "Ponožky 3/4 Socks 3Pack Grey - GymBeam šedá XL - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -68363,7 +68199,7 @@
     "ean": "8586025628587",
     "ean_raw": "8586025628587",
     "sku": "96397",
-    "name": "Ponožky Ankle Socks 3Pack White - GymBeam bílá S",
+    "name": "Ponožky Ankle Socks 3Pack White - GymBeam bílá S - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -68374,7 +68210,7 @@
     "ean": "8586025628594",
     "ean_raw": "8586025628594",
     "sku": "96394",
-    "name": "Ponožky Ankle Socks 3Pack White - GymBeam bílá M",
+    "name": "Ponožky Ankle Socks 3Pack White - GymBeam bílá M - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -68385,7 +68221,7 @@
     "ean": "8586025628600",
     "ean_raw": "8586025628600",
     "sku": "96391",
-    "name": "Ponožky Ankle Socks 3Pack White - GymBeam bílá L",
+    "name": "Ponožky Ankle Socks 3Pack White - GymBeam bílá L - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -68396,7 +68232,7 @@
     "ean": "8586025628617",
     "ean_raw": "8586025628617",
     "sku": "96388",
-    "name": "Ponožky Ankle Socks 3Pack White - GymBeam bílá XL",
+    "name": "Ponožky Ankle Socks 3Pack White - GymBeam bílá XL - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -68407,7 +68243,7 @@
     "ean": "8586025628624",
     "ean_raw": "8586025628624",
     "sku": "96409",
-    "name": "Ponožky Ankle Socks 3Pack Black - GymBeam černá S",
+    "name": "Ponožky Ankle Socks 3Pack Black - GymBeam černá S - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -68418,7 +68254,7 @@
     "ean": "8586025628631",
     "ean_raw": "8586025628631",
     "sku": "96406",
-    "name": "Ponožky Ankle Socks 3Pack Black - GymBeam černá M",
+    "name": "Ponožky Ankle Socks 3Pack Black - GymBeam černá M - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -68429,7 +68265,7 @@
     "ean": "8586025628648",
     "ean_raw": "8586025628648",
     "sku": "96403",
-    "name": "Ponožky Ankle Socks 3Pack Black - GymBeam černá L",
+    "name": "Ponožky Ankle Socks 3Pack Black - GymBeam černá L - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -68440,7 +68276,7 @@
     "ean": "8586025628655",
     "ean_raw": "8586025628655",
     "sku": "96400",
-    "name": "Ponožky Ankle Socks 3Pack Black - GymBeam černá XL",
+    "name": "Ponožky Ankle Socks 3Pack Black - GymBeam černá XL - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -68451,7 +68287,7 @@
     "ean": "8586025628662",
     "ean_raw": "8586025628662",
     "sku": "96421",
-    "name": "Ponožky Ankle Socks 3Pack Grey - GymBeam šedá S",
+    "name": "Ponožky Ankle Socks 3Pack Grey - GymBeam šedá S - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -68462,7 +68298,7 @@
     "ean": "8586025628679",
     "ean_raw": "8586025628679",
     "sku": "96418",
-    "name": "Ponožky Ankle Socks 3Pack Grey - GymBeam šedá M",
+    "name": "Ponožky Ankle Socks 3Pack Grey - GymBeam šedá M - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -68473,7 +68309,7 @@
     "ean": "8586025628686",
     "ean_raw": "8586025628686",
     "sku": "96415",
-    "name": "Ponožky Ankle Socks 3Pack Grey - GymBeam šedá L",
+    "name": "Ponožky Ankle Socks 3Pack Grey - GymBeam šedá L - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -68484,7 +68320,7 @@
     "ean": "8586025628693",
     "ean_raw": "8586025628693",
     "sku": "96412",
-    "name": "Ponožky Ankle Socks 3Pack Grey - GymBeam šedá XL",
+    "name": "Ponožky Ankle Socks 3Pack Grey - GymBeam šedá XL - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -69255,6 +69091,17 @@
     "ean_raw": "8586025951326",
     "sku": "90331",
     "name": "Sportovní podprsenka Venture Black - BeastPink černá L",
+    "feeds": [
+      "gymbeam"
+    ],
+    "occurrences": 1
+  },
+  {
+    "feed": "gymbeam",
+    "ean": "8586025951333",
+    "ean_raw": "8586025951333",
+    "sku": "90328",
+    "name": "Sportovní podprsenka Venture Black - BeastPink černá XL",
     "feeds": [
       "gymbeam"
     ],
@@ -70604,17 +70451,6 @@
   },
   {
     "feed": "gymbeam",
-    "ean": "8586025953733",
-    "ean_raw": "8586025953733",
-    "sku": "91648",
-    "name": "Dámský overal Bliss Black - BeastPink černá M",
-    "feeds": [
-      "gymbeam"
-    ],
-    "occurrences": 1
-  },
-  {
-    "feed": "gymbeam",
     "ean": "8586025953832",
     "ean_raw": "8586025953832",
     "sku": "80116",
@@ -70725,10 +70561,32 @@
   },
   {
     "feed": "gymbeam",
+    "ean": "8586025955263",
+    "ean_raw": "8586025955263",
+    "sku": "91507",
+    "name": "Dámská mikina Cropped Bliss Grey - BeastPink šedá XS",
+    "feeds": [
+      "gymbeam"
+    ],
+    "occurrences": 1
+  },
+  {
+    "feed": "gymbeam",
     "ean": "8586025955355",
     "ean_raw": "8586025955355",
     "sku": "91519",
     "name": "Dámská mikina Cropped Bliss Pink - BeastPink růžová L",
+    "feeds": [
+      "gymbeam"
+    ],
+    "occurrences": 1
+  },
+  {
+    "feed": "gymbeam",
+    "ean": "8586025955454",
+    "ean_raw": "8586025955454",
+    "sku": "91879",
+    "name": "Dámské tepláky Bliss Grey - BeastPink šedá S",
     "feeds": [
       "gymbeam"
     ],
@@ -70772,7 +70630,7 @@
     "ean": "8586025955652",
     "ean_raw": "8586025955652",
     "sku": "91987",
-    "name": "Tanga kalhotky 3Pack Černá - GymBeam černá XS",
+    "name": "Tanga kalhotky 3Pack Černá - GymBeam černá XS - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -70783,7 +70641,7 @@
     "ean": "8586025955669",
     "ean_raw": "8586025955669",
     "sku": "91984",
-    "name": "Tanga kalhotky 3Pack Černá - GymBeam černá S",
+    "name": "Tanga kalhotky 3Pack Černá - GymBeam černá S - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -70794,7 +70652,7 @@
     "ean": "8586025955676",
     "ean_raw": "8586025955676",
     "sku": "91981",
-    "name": "Tanga kalhotky 3Pack Černá - GymBeam černá M",
+    "name": "Tanga kalhotky 3Pack Černá - GymBeam černá M - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -70805,7 +70663,7 @@
     "ean": "8586025955683",
     "ean_raw": "8586025955683",
     "sku": "91978",
-    "name": "Tanga kalhotky 3Pack Černá - GymBeam černá L",
+    "name": "Tanga kalhotky 3Pack Černá - GymBeam černá L - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -70816,7 +70674,7 @@
     "ean": "8586025955690",
     "ean_raw": "8586025955690",
     "sku": "91975",
-    "name": "Tanga kalhotky 3Pack Černá - GymBeam černá XL",
+    "name": "Tanga kalhotky 3Pack Černá - GymBeam černá XL - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -70827,7 +70685,7 @@
     "ean": "8586025955706",
     "ean_raw": "8586025955706",
     "sku": "91972",
-    "name": "Tanga kalhotky 3Pack Černá - GymBeam černá XXL",
+    "name": "Tanga kalhotky 3Pack Černá - GymBeam černá XXL - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -70838,7 +70696,7 @@
     "ean": "8586025955713",
     "ean_raw": "8586025955713",
     "sku": "92080",
-    "name": "Tanga kalhotky 3Pack White - GymBeam bílá XS",
+    "name": "Tanga kalhotky 3Pack White - GymBeam bílá XS - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -70849,7 +70707,7 @@
     "ean": "8586025955720",
     "ean_raw": "8586025955720",
     "sku": "92077",
-    "name": "Tanga kalhotky 3Pack White - GymBeam bílá S",
+    "name": "Tanga kalhotky 3Pack White - GymBeam bílá S - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -70860,7 +70718,7 @@
     "ean": "8586025955737",
     "ean_raw": "8586025955737",
     "sku": "92074",
-    "name": "Tanga kalhotky 3Pack White - GymBeam bílá M",
+    "name": "Tanga kalhotky 3Pack White - GymBeam bílá M - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -70871,7 +70729,7 @@
     "ean": "8586025955744",
     "ean_raw": "8586025955744",
     "sku": "92071",
-    "name": "Tanga kalhotky 3Pack White - GymBeam bílá L",
+    "name": "Tanga kalhotky 3Pack White - GymBeam bílá L - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -70882,7 +70740,7 @@
     "ean": "8586025955751",
     "ean_raw": "8586025955751",
     "sku": "92068",
-    "name": "Tanga kalhotky 3Pack White - GymBeam bílá XL",
+    "name": "Tanga kalhotky 3Pack White - GymBeam bílá XL - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -70893,7 +70751,7 @@
     "ean": "8586025955768",
     "ean_raw": "8586025955768",
     "sku": "92065",
-    "name": "Tanga kalhotky 3Pack White - GymBeam bílá XXL",
+    "name": "Tanga kalhotky 3Pack White - GymBeam bílá XXL - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -70904,7 +70762,7 @@
     "ean": "8586025955775",
     "ean_raw": "8586025955775",
     "sku": "92101",
-    "name": "Tanga kalhotky 3Pack Šedá - GymBeam šedá XS",
+    "name": "Tanga kalhotky 3Pack Šedá - GymBeam šedá XS - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -70915,7 +70773,7 @@
     "ean": "8586025955782",
     "ean_raw": "8586025955782",
     "sku": "92098",
-    "name": "Tanga kalhotky 3Pack Šedá - GymBeam šedá S",
+    "name": "Tanga kalhotky 3Pack Šedá - GymBeam šedá S - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -70926,7 +70784,7 @@
     "ean": "8586025955799",
     "ean_raw": "8586025955799",
     "sku": "92095",
-    "name": "Tanga kalhotky 3Pack Šedá - GymBeam šedá M",
+    "name": "Tanga kalhotky 3Pack Šedá - GymBeam šedá M - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -70937,7 +70795,7 @@
     "ean": "8586025955805",
     "ean_raw": "8586025955805",
     "sku": "92092",
-    "name": "Tanga kalhotky 3Pack Šedá - GymBeam šedá L",
+    "name": "Tanga kalhotky 3Pack Šedá - GymBeam šedá L - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -70948,7 +70806,7 @@
     "ean": "8586025955812",
     "ean_raw": "8586025955812",
     "sku": "92089",
-    "name": "Tanga kalhotky 3Pack Šedá - GymBeam šedá XL",
+    "name": "Tanga kalhotky 3Pack Šedá - GymBeam šedá XL - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -70959,7 +70817,7 @@
     "ean": "8586025955829",
     "ean_raw": "8586025955829",
     "sku": "92086",
-    "name": "Tanga kalhotky 3Pack Šedá - GymBeam šedá XXL",
+    "name": "Tanga kalhotky 3Pack Šedá - GymBeam šedá XXL - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -72287,17 +72145,6 @@
   },
   {
     "feed": "gymbeam",
-    "ean": "8586025959018",
-    "ean_raw": "8586025959018",
-    "sku": "92893",
-    "name": "Dámské legíny Ignite Dark Red - GymBeam červená XXL",
-    "feeds": [
-      "gymbeam"
-    ],
-    "occurrences": 1
-  },
-  {
-    "feed": "gymbeam",
     "ean": "8586025959025",
     "ean_raw": "8586025959025",
     "sku": "92926",
@@ -72719,7 +72566,7 @@
     "ean": "8586026383980",
     "ean_raw": "8586026383980",
     "sku": "95113",
-    "name": "Ponožky No-show 2Pack Black - GymBeam černá S",
+    "name": "Ponožky No-show 2Pack Black - GymBeam černá S - 2pack",
     "feeds": [
       "gymbeam"
     ],
@@ -72730,7 +72577,7 @@
     "ean": "8586026383997",
     "ean_raw": "8586026383997",
     "sku": "95116",
-    "name": "Ponožky No-show 2Pack Black - GymBeam černá M",
+    "name": "Ponožky No-show 2Pack Black - GymBeam černá M - 2pack",
     "feeds": [
       "gymbeam"
     ],
@@ -72741,7 +72588,7 @@
     "ean": "8586026384024",
     "ean_raw": "8586026384024",
     "sku": "95119",
-    "name": "Ponožky No-show 2Pack Black - GymBeam černá L",
+    "name": "Ponožky No-show 2Pack Black - GymBeam černá L - 2pack",
     "feeds": [
       "gymbeam"
     ],
@@ -72752,7 +72599,7 @@
     "ean": "8586026384048",
     "ean_raw": "8586026384048",
     "sku": "95122",
-    "name": "Ponožky No-show 2Pack Black - GymBeam černá XL",
+    "name": "Ponožky No-show 2Pack Black - GymBeam černá XL - 2pack",
     "feeds": [
       "gymbeam"
     ],
@@ -72763,7 +72610,7 @@
     "ean": "8586026384055",
     "ean_raw": "8586026384055",
     "sku": "95128",
-    "name": "Ponožky No-show 2Pack White - GymBeam bílá S",
+    "name": "Ponožky No-show 2Pack White - GymBeam bílá S - 2pack",
     "feeds": [
       "gymbeam"
     ],
@@ -72785,7 +72632,7 @@
     "ean": "8586026384116",
     "ean_raw": "8586026384116",
     "sku": "95131",
-    "name": "Ponožky No-show 2Pack White - GymBeam bílá M",
+    "name": "Ponožky No-show 2Pack White - GymBeam bílá M - 2pack",
     "feeds": [
       "gymbeam"
     ],
@@ -72796,7 +72643,7 @@
     "ean": "8586026384123",
     "ean_raw": "8586026384123",
     "sku": "95134",
-    "name": "Ponožky No-show 2Pack White - GymBeam bílá L",
+    "name": "Ponožky No-show 2Pack White - GymBeam bílá L - 2pack",
     "feeds": [
       "gymbeam"
     ],
@@ -72807,7 +72654,7 @@
     "ean": "8586026384130",
     "ean_raw": "8586026384130",
     "sku": "95137",
-    "name": "Ponožky No-show 2Pack White - GymBeam bílá XL",
+    "name": "Ponožky No-show 2Pack White - GymBeam bílá XL - 2pack",
     "feeds": [
       "gymbeam"
     ],
@@ -73464,17 +73311,6 @@
   },
   {
     "feed": "gymbeam",
-    "ean": "8586026388886",
-    "ean_raw": "8586026388886",
-    "sku": "95944",
-    "name": "Kompresní tričko s dlouhým rukávem High Blue - GymBeam modrá L",
-    "feeds": [
-      "gymbeam"
-    ],
-    "occurrences": 1
-  },
-  {
-    "feed": "gymbeam",
     "ean": "8586026388909",
     "ean_raw": "8586026388909",
     "sku": "95767",
@@ -73684,6 +73520,17 @@
   },
   {
     "feed": "gymbeam",
+    "ean": "8586026389388",
+    "ean_raw": "8586026389388",
+    "sku": "97954",
+    "name": "Běžecká bunda Pulse Vetiver - GymBeam zelená S",
+    "feeds": [
+      "gymbeam"
+    ],
+    "occurrences": 1
+  },
+  {
+    "feed": "gymbeam",
     "ean": "8586026389425",
     "ean_raw": "8586026389425",
     "sku": "97942",
@@ -73743,17 +73590,6 @@
     "ean_raw": "8586026389494",
     "sku": "97960",
     "name": "Běžecká bunda Pulse Orange - GymBeam oranžová XXL",
-    "feeds": [
-      "gymbeam"
-    ],
-    "occurrences": 1
-  },
-  {
-    "feed": "gymbeam",
-    "ean": "8586026389517",
-    "ean_raw": "8586026389517",
-    "sku": "97987",
-    "name": "Běžecká mikina 1/2 Zip Pulse Black - GymBeam černá M",
     "feeds": [
       "gymbeam"
     ],
@@ -73974,17 +73810,6 @@
     "ean_raw": "8586026389883",
     "sku": "98368",
     "name": "Dámské běžecké legíny Pulse Black - GymBeam černá M",
-    "feeds": [
-      "gymbeam"
-    ],
-    "occurrences": 1
-  },
-  {
-    "feed": "gymbeam",
-    "ean": "8586026389890",
-    "ean_raw": "8586026389890",
-    "sku": "98365",
-    "name": "Dámské běžecké legíny Pulse Black - GymBeam černá L",
     "feeds": [
       "gymbeam"
     ],
@@ -74630,6 +74455,17 @@
   },
   {
     "feed": "gymbeam",
+    "ean": "8586026390773",
+    "ean_raw": "8586026390773",
+    "sku": "98020",
+    "name": "Běžecké tričko Pulse Black - GymBeam černá L",
+    "feeds": [
+      "gymbeam"
+    ],
+    "occurrences": 1
+  },
+  {
+    "feed": "gymbeam",
     "ean": "8586026390803",
     "ean_raw": "8586026390803",
     "sku": "95275",
@@ -74853,7 +74689,7 @@
     "ean": "8586026391831",
     "ean_raw": "8586026391831",
     "sku": "98494",
-    "name": "Pánské boxerky Soft 2Pack Black - GymBeam černá S",
+    "name": "Pánské boxerky Soft 2Pack Black - GymBeam černá S - 2pack",
     "feeds": [
       "gymbeam"
     ],
@@ -74864,7 +74700,7 @@
     "ean": "8586026391848",
     "ean_raw": "8586026391848",
     "sku": "98491",
-    "name": "Pánské boxerky Soft 2Pack Black - GymBeam černá M",
+    "name": "Pánské boxerky Soft 2Pack Black - GymBeam černá M - 2pack",
     "feeds": [
       "gymbeam"
     ],
@@ -74875,7 +74711,7 @@
     "ean": "8586026391855",
     "ean_raw": "8586026391855",
     "sku": "98488",
-    "name": "Pánské boxerky Soft 2Pack Black - GymBeam černá L",
+    "name": "Pánské boxerky Soft 2Pack Black - GymBeam černá L - 2pack",
     "feeds": [
       "gymbeam"
     ],
@@ -74886,7 +74722,7 @@
     "ean": "8586026391862",
     "ean_raw": "8586026391862",
     "sku": "98485",
-    "name": "Pánské boxerky Soft 2Pack Black - GymBeam černá XL",
+    "name": "Pánské boxerky Soft 2Pack Black - GymBeam černá XL - 2pack",
     "feeds": [
       "gymbeam"
     ],
@@ -74897,7 +74733,7 @@
     "ean": "8586026391879",
     "ean_raw": "8586026391879",
     "sku": "98482",
-    "name": "Pánské boxerky Soft 2Pack Black - GymBeam černá XXL",
+    "name": "Pánské boxerky Soft 2Pack Black - GymBeam černá XXL - 2pack",
     "feeds": [
       "gymbeam"
     ],
@@ -74908,7 +74744,7 @@
     "ean": "8586026391886",
     "ean_raw": "8586026391886",
     "sku": "98479",
-    "name": "Pánské boxerky Soft 2Pack Black - GymBeam černá XXXL",
+    "name": "Pánské boxerky Soft 2Pack Black - GymBeam černá XXXL - 2pack",
     "feeds": [
       "gymbeam"
     ],
@@ -74919,7 +74755,7 @@
     "ean": "8586026391893",
     "ean_raw": "8586026391893",
     "sku": "98515",
-    "name": "Pánské boxerky Soft 2Pack Blue - GymBeam modrá S",
+    "name": "Pánské boxerky Soft 2Pack Blue - GymBeam modrá S - 2pack",
     "feeds": [
       "gymbeam"
     ],
@@ -74930,7 +74766,7 @@
     "ean": "8586026391909",
     "ean_raw": "8586026391909",
     "sku": "98512",
-    "name": "Pánské boxerky Soft 2Pack Blue - GymBeam modrá M",
+    "name": "Pánské boxerky Soft 2Pack Blue - GymBeam modrá M - 2pack",
     "feeds": [
       "gymbeam"
     ],
@@ -74941,7 +74777,7 @@
     "ean": "8586026391916",
     "ean_raw": "8586026391916",
     "sku": "98509",
-    "name": "Pánské boxerky Soft 2Pack Blue - GymBeam modrá L",
+    "name": "Pánské boxerky Soft 2Pack Blue - GymBeam modrá L - 2pack",
     "feeds": [
       "gymbeam"
     ],
@@ -74952,7 +74788,7 @@
     "ean": "8586026391923",
     "ean_raw": "8586026391923",
     "sku": "98506",
-    "name": "Pánské boxerky Soft 2Pack Blue - GymBeam modrá XL",
+    "name": "Pánské boxerky Soft 2Pack Blue - GymBeam modrá XL - 2pack",
     "feeds": [
       "gymbeam"
     ],
@@ -74963,7 +74799,7 @@
     "ean": "8586026391930",
     "ean_raw": "8586026391930",
     "sku": "98503",
-    "name": "Pánské boxerky Soft 2Pack Blue - GymBeam modrá XXL",
+    "name": "Pánské boxerky Soft 2Pack Blue - GymBeam modrá XXL - 2pack",
     "feeds": [
       "gymbeam"
     ],
@@ -74974,7 +74810,7 @@
     "ean": "8586026391947",
     "ean_raw": "8586026391947",
     "sku": "98500",
-    "name": "Pánské boxerky Soft 2Pack Blue - GymBeam modrá XXXL",
+    "name": "Pánské boxerky Soft 2Pack Blue - GymBeam modrá XXXL - 2pack",
     "feeds": [
       "gymbeam"
     ],
@@ -74985,7 +74821,7 @@
     "ean": "8586026391954",
     "ean_raw": "8586026391954",
     "sku": "98536",
-    "name": "Pánské boxerky Seamless 2Pack Black - GymBeam černá S",
+    "name": "Pánské boxerky Seamless 2Pack Black - GymBeam černá S - 2pack",
     "feeds": [
       "gymbeam"
     ],
@@ -74996,7 +74832,7 @@
     "ean": "8586026391961",
     "ean_raw": "8586026391961",
     "sku": "98533",
-    "name": "Pánské boxerky Seamless 2Pack Black - GymBeam černá M",
+    "name": "Pánské boxerky Seamless 2Pack Black - GymBeam černá M - 2pack",
     "feeds": [
       "gymbeam"
     ],
@@ -75007,7 +74843,7 @@
     "ean": "8586026391978",
     "ean_raw": "8586026391978",
     "sku": "98530",
-    "name": "Pánské boxerky Seamless 2Pack Black - GymBeam černá L",
+    "name": "Pánské boxerky Seamless 2Pack Black - GymBeam černá L - 2pack",
     "feeds": [
       "gymbeam"
     ],
@@ -75018,7 +74854,7 @@
     "ean": "8586026391985",
     "ean_raw": "8586026391985",
     "sku": "98527",
-    "name": "Pánské boxerky Seamless 2Pack Black - GymBeam černá XL",
+    "name": "Pánské boxerky Seamless 2Pack Black - GymBeam černá XL - 2pack",
     "feeds": [
       "gymbeam"
     ],
@@ -75029,7 +74865,7 @@
     "ean": "8586026391992",
     "ean_raw": "8586026391992",
     "sku": "98524",
-    "name": "Pánské boxerky Seamless 2Pack Black - GymBeam černá XXL",
+    "name": "Pánské boxerky Seamless 2Pack Black - GymBeam černá XXL - 2pack",
     "feeds": [
       "gymbeam"
     ],
@@ -75040,7 +74876,7 @@
     "ean": "8586026392005",
     "ean_raw": "8586026392005",
     "sku": "98521",
-    "name": "Pánské boxerky Seamless 2Pack Black - GymBeam černá XXXL",
+    "name": "Pánské boxerky Seamless 2Pack Black - GymBeam černá XXXL - 2pack",
     "feeds": [
       "gymbeam"
     ],
@@ -75073,7 +74909,7 @@
     "ean": "8586026392029",
     "ean_raw": "8586026392029",
     "sku": "98557",
-    "name": "Pánské boxerky Seamless 2Pack Army - GymBeam zelená S",
+    "name": "Pánské boxerky Seamless 2Pack Army - GymBeam zelená S - 2pack",
     "feeds": [
       "gymbeam"
     ],
@@ -75084,7 +74920,7 @@
     "ean": "8586026392036",
     "ean_raw": "8586026392036",
     "sku": "98554",
-    "name": "Pánské boxerky Seamless 2Pack Army - GymBeam zelená M",
+    "name": "Pánské boxerky Seamless 2Pack Army - GymBeam zelená M - 2pack",
     "feeds": [
       "gymbeam"
     ],
@@ -75095,7 +74931,7 @@
     "ean": "8586026392043",
     "ean_raw": "8586026392043",
     "sku": "98551",
-    "name": "Pánské boxerky Seamless 2Pack Army - GymBeam zelená L",
+    "name": "Pánské boxerky Seamless 2Pack Army - GymBeam zelená L - 2pack",
     "feeds": [
       "gymbeam"
     ],
@@ -75106,7 +74942,7 @@
     "ean": "8586026392050",
     "ean_raw": "8586026392050",
     "sku": "98548",
-    "name": "Pánské boxerky Seamless 2Pack Army - GymBeam zelená XL",
+    "name": "Pánské boxerky Seamless 2Pack Army - GymBeam zelená XL - 2pack",
     "feeds": [
       "gymbeam"
     ],
@@ -75117,7 +74953,7 @@
     "ean": "8586026392067",
     "ean_raw": "8586026392067",
     "sku": "98545",
-    "name": "Pánské boxerky Seamless 2Pack Army - GymBeam zelená XXL",
+    "name": "Pánské boxerky Seamless 2Pack Army - GymBeam zelená XXL - 2pack",
     "feeds": [
       "gymbeam"
     ],
@@ -75128,7 +74964,7 @@
     "ean": "8586026392074",
     "ean_raw": "8586026392074",
     "sku": "98542",
-    "name": "Pánské boxerky Seamless 2Pack Army - GymBeam zelená XXXL",
+    "name": "Pánské boxerky Seamless 2Pack Army - GymBeam zelená XXXL - 2pack",
     "feeds": [
       "gymbeam"
     ],
@@ -75139,7 +74975,7 @@
     "ean": "8586026392081",
     "ean_raw": "8586026392081",
     "sku": "98578",
-    "name": "Brazilské kalhotky 2Pack Černá - GymBeam černá XS",
+    "name": "Brazilské kalhotky 2Pack Černá - GymBeam černá XS - 2pack",
     "feeds": [
       "gymbeam"
     ],
@@ -75150,7 +74986,7 @@
     "ean": "8586026392098",
     "ean_raw": "8586026392098",
     "sku": "98575",
-    "name": "Brazilské kalhotky 2Pack Černá - GymBeam černá S",
+    "name": "Brazilské kalhotky 2Pack Černá - GymBeam černá S - 2pack",
     "feeds": [
       "gymbeam"
     ],
@@ -75161,7 +74997,7 @@
     "ean": "8586026392104",
     "ean_raw": "8586026392104",
     "sku": "98572",
-    "name": "Brazilské kalhotky 2Pack Černá - GymBeam černá M",
+    "name": "Brazilské kalhotky 2Pack Černá - GymBeam černá M - 2pack",
     "feeds": [
       "gymbeam"
     ],
@@ -75172,7 +75008,7 @@
     "ean": "8586026392111",
     "ean_raw": "8586026392111",
     "sku": "98569",
-    "name": "Brazilské kalhotky 2Pack Černá - GymBeam černá L",
+    "name": "Brazilské kalhotky 2Pack Černá - GymBeam černá L - 2pack",
     "feeds": [
       "gymbeam"
     ],
@@ -75183,7 +75019,7 @@
     "ean": "8586026392128",
     "ean_raw": "8586026392128",
     "sku": "98566",
-    "name": "Brazilské kalhotky 2Pack Černá - GymBeam černá XL",
+    "name": "Brazilské kalhotky 2Pack Černá - GymBeam černá XL - 2pack",
     "feeds": [
       "gymbeam"
     ],
@@ -75194,7 +75030,7 @@
     "ean": "8586026392135",
     "ean_raw": "8586026392135",
     "sku": "98563",
-    "name": "Brazilské kalhotky 2Pack Černá - GymBeam černá XXL",
+    "name": "Brazilské kalhotky 2Pack Černá - GymBeam černá XXL - 2pack",
     "feeds": [
       "gymbeam"
     ],
@@ -75205,7 +75041,7 @@
     "ean": "8586026392142",
     "ean_raw": "8586026392142",
     "sku": "98599",
-    "name": "Brazilské kalhotky 2Pack Nude - GymBeam cream XS",
+    "name": "Brazilské kalhotky 2Pack Nude - GymBeam cream XS - 2pack",
     "feeds": [
       "gymbeam"
     ],
@@ -75216,7 +75052,7 @@
     "ean": "8586026392159",
     "ean_raw": "8586026392159",
     "sku": "98596",
-    "name": "Brazilské kalhotky 2Pack Nude - GymBeam cream S",
+    "name": "Brazilské kalhotky 2Pack Nude - GymBeam cream S - 2pack",
     "feeds": [
       "gymbeam"
     ],
@@ -75227,7 +75063,7 @@
     "ean": "8586026392166",
     "ean_raw": "8586026392166",
     "sku": "98593",
-    "name": "Brazilské kalhotky 2Pack Nude - GymBeam cream M",
+    "name": "Brazilské kalhotky 2Pack Nude - GymBeam cream M - 2pack",
     "feeds": [
       "gymbeam"
     ],
@@ -75238,7 +75074,7 @@
     "ean": "8586026392173",
     "ean_raw": "8586026392173",
     "sku": "98590",
-    "name": "Brazilské kalhotky 2Pack Nude - GymBeam cream L",
+    "name": "Brazilské kalhotky 2Pack Nude - GymBeam cream L - 2pack",
     "feeds": [
       "gymbeam"
     ],
@@ -75249,7 +75085,7 @@
     "ean": "8586026392180",
     "ean_raw": "8586026392180",
     "sku": "98587",
-    "name": "Brazilské kalhotky 2Pack Nude - GymBeam cream XL",
+    "name": "Brazilské kalhotky 2Pack Nude - GymBeam cream XL - 2pack",
     "feeds": [
       "gymbeam"
     ],
@@ -75260,7 +75096,7 @@
     "ean": "8586026392197",
     "ean_raw": "8586026392197",
     "sku": "98584",
-    "name": "Brazilské kalhotky 2Pack Nude - GymBeam cream XXL",
+    "name": "Brazilské kalhotky 2Pack Nude - GymBeam cream XXL - 2pack",
     "feeds": [
       "gymbeam"
     ],
@@ -75271,7 +75107,7 @@
     "ean": "8586026392203",
     "ean_raw": "8586026392203",
     "sku": "98620",
-    "name": "Brazilské kalhotky 2Pack Růžové - GymBeam růžová XS",
+    "name": "Brazilské kalhotky 2Pack Růžové - GymBeam růžová XS - 2pack",
     "feeds": [
       "gymbeam"
     ],
@@ -75282,7 +75118,7 @@
     "ean": "8586026392210",
     "ean_raw": "8586026392210",
     "sku": "98617",
-    "name": "Brazilské kalhotky 2Pack Růžové - GymBeam růžová S",
+    "name": "Brazilské kalhotky 2Pack Růžové - GymBeam růžová S - 2pack",
     "feeds": [
       "gymbeam"
     ],
@@ -75293,7 +75129,7 @@
     "ean": "8586026392227",
     "ean_raw": "8586026392227",
     "sku": "98614",
-    "name": "Brazilské kalhotky 2Pack Růžové - GymBeam růžová M",
+    "name": "Brazilské kalhotky 2Pack Růžové - GymBeam růžová M - 2pack",
     "feeds": [
       "gymbeam"
     ],
@@ -75304,7 +75140,7 @@
     "ean": "8586026392234",
     "ean_raw": "8586026392234",
     "sku": "98611",
-    "name": "Brazilské kalhotky 2Pack Růžové - GymBeam růžová L",
+    "name": "Brazilské kalhotky 2Pack Růžové - GymBeam růžová L - 2pack",
     "feeds": [
       "gymbeam"
     ],
@@ -75315,7 +75151,7 @@
     "ean": "8586026392241",
     "ean_raw": "8586026392241",
     "sku": "98608",
-    "name": "Brazilské kalhotky 2Pack Růžové - GymBeam růžová XL",
+    "name": "Brazilské kalhotky 2Pack Růžové - GymBeam růžová XL - 2pack",
     "feeds": [
       "gymbeam"
     ],
@@ -75326,7 +75162,7 @@
     "ean": "8586026392258",
     "ean_raw": "8586026392258",
     "sku": "98605",
-    "name": "Brazilské kalhotky 2Pack Růžové - GymBeam růžová XXL",
+    "name": "Brazilské kalhotky 2Pack Růžové - GymBeam růžová XXL - 2pack",
     "feeds": [
       "gymbeam"
     ],
@@ -75337,7 +75173,7 @@
     "ean": "8586026392265",
     "ean_raw": "8586026392265",
     "sku": "98641",
-    "name": "Kalhotky Highrise 2Pack Černá - GymBeam černá XS",
+    "name": "Kalhotky Highrise 2Pack Černá - GymBeam černá XS - 2pack",
     "feeds": [
       "gymbeam"
     ],
@@ -75348,7 +75184,7 @@
     "ean": "8586026392272",
     "ean_raw": "8586026392272",
     "sku": "98638",
-    "name": "Kalhotky Highrise 2Pack Černá - GymBeam černá S",
+    "name": "Kalhotky Highrise 2Pack Černá - GymBeam černá S - 2pack",
     "feeds": [
       "gymbeam"
     ],
@@ -75359,7 +75195,7 @@
     "ean": "8586026392289",
     "ean_raw": "8586026392289",
     "sku": "98635",
-    "name": "Kalhotky Highrise 2Pack Černá - GymBeam černá M",
+    "name": "Kalhotky Highrise 2Pack Černá - GymBeam černá M - 2pack",
     "feeds": [
       "gymbeam"
     ],
@@ -75370,7 +75206,7 @@
     "ean": "8586026392296",
     "ean_raw": "8586026392296",
     "sku": "98632",
-    "name": "Kalhotky Highrise 2Pack Černá - GymBeam černá L",
+    "name": "Kalhotky Highrise 2Pack Černá - GymBeam černá L - 2pack",
     "feeds": [
       "gymbeam"
     ],
@@ -75381,7 +75217,7 @@
     "ean": "8586026392302",
     "ean_raw": "8586026392302",
     "sku": "98629",
-    "name": "Kalhotky Highrise 2Pack Černá - GymBeam černá XL",
+    "name": "Kalhotky Highrise 2Pack Černá - GymBeam černá XL - 2pack",
     "feeds": [
       "gymbeam"
     ],
@@ -75392,7 +75228,7 @@
     "ean": "8586026392319",
     "ean_raw": "8586026392319",
     "sku": "98626",
-    "name": "Kalhotky Highrise 2Pack Černá - GymBeam černá XXL",
+    "name": "Kalhotky Highrise 2Pack Černá - GymBeam černá XXL - 2pack",
     "feeds": [
       "gymbeam"
     ],
@@ -75403,7 +75239,7 @@
     "ean": "8586026392357",
     "ean_raw": "8586026392357",
     "sku": "98662",
-    "name": "Kalhotky Highrise 2Pack Nude - GymBeam cream XS",
+    "name": "Kalhotky Highrise 2Pack Nude - GymBeam cream XS - 2pack",
     "feeds": [
       "gymbeam"
     ],
@@ -75414,7 +75250,7 @@
     "ean": "8586026392371",
     "ean_raw": "8586026392371",
     "sku": "98659",
-    "name": "Kalhotky Highrise 2Pack Nude - GymBeam cream S",
+    "name": "Kalhotky Highrise 2Pack Nude - GymBeam cream S - 2pack",
     "feeds": [
       "gymbeam"
     ],
@@ -75425,7 +75261,7 @@
     "ean": "8586026392418",
     "ean_raw": "8586026392418",
     "sku": "98656",
-    "name": "Kalhotky Highrise 2Pack Nude - GymBeam cream M",
+    "name": "Kalhotky Highrise 2Pack Nude - GymBeam cream M - 2pack",
     "feeds": [
       "gymbeam"
     ],
@@ -75436,7 +75272,7 @@
     "ean": "8586026392432",
     "ean_raw": "8586026392432",
     "sku": "98653",
-    "name": "Kalhotky Highrise 2Pack Nude - GymBeam cream L",
+    "name": "Kalhotky Highrise 2Pack Nude - GymBeam cream L - 2pack",
     "feeds": [
       "gymbeam"
     ],
@@ -75447,7 +75283,7 @@
     "ean": "8586026392463",
     "ean_raw": "8586026392463",
     "sku": "98650",
-    "name": "Kalhotky Highrise 2Pack Nude - GymBeam cream XL",
+    "name": "Kalhotky Highrise 2Pack Nude - GymBeam cream XL - 2pack",
     "feeds": [
       "gymbeam"
     ],
@@ -75458,7 +75294,7 @@
     "ean": "8586026392470",
     "ean_raw": "8586026392470",
     "sku": "98647",
-    "name": "Kalhotky Highrise 2Pack Nude - GymBeam cream XXL",
+    "name": "Kalhotky Highrise 2Pack Nude - GymBeam cream XXL - 2pack",
     "feeds": [
       "gymbeam"
     ],
@@ -75469,7 +75305,7 @@
     "ean": "8586026392487",
     "ean_raw": "8586026392487",
     "sku": "98683",
-    "name": "Kalhotky Highrise 2Pack Pink - GymBeam růžová XS",
+    "name": "Kalhotky Highrise 2Pack Pink - GymBeam růžová XS - 2pack",
     "feeds": [
       "gymbeam"
     ],
@@ -75480,7 +75316,7 @@
     "ean": "8586026392494",
     "ean_raw": "8586026392494",
     "sku": "98680",
-    "name": "Kalhotky Highrise 2Pack Pink - GymBeam růžová S",
+    "name": "Kalhotky Highrise 2Pack Pink - GymBeam růžová S - 2pack",
     "feeds": [
       "gymbeam"
     ],
@@ -75491,7 +75327,7 @@
     "ean": "8586026392500",
     "ean_raw": "8586026392500",
     "sku": "98677",
-    "name": "Kalhotky Highrise 2Pack Pink - GymBeam růžová M",
+    "name": "Kalhotky Highrise 2Pack Pink - GymBeam růžová M - 2pack",
     "feeds": [
       "gymbeam"
     ],
@@ -75502,7 +75338,7 @@
     "ean": "8586026392517",
     "ean_raw": "8586026392517",
     "sku": "98674",
-    "name": "Kalhotky Highrise 2Pack Pink - GymBeam růžová L",
+    "name": "Kalhotky Highrise 2Pack Pink - GymBeam růžová L - 2pack",
     "feeds": [
       "gymbeam"
     ],
@@ -75513,7 +75349,7 @@
     "ean": "8586026392524",
     "ean_raw": "8586026392524",
     "sku": "98671",
-    "name": "Kalhotky Highrise 2Pack Pink - GymBeam růžová XL",
+    "name": "Kalhotky Highrise 2Pack Pink - GymBeam růžová XL - 2pack",
     "feeds": [
       "gymbeam"
     ],
@@ -75524,7 +75360,7 @@
     "ean": "8586026392531",
     "ean_raw": "8586026392531",
     "sku": "98668",
-    "name": "Kalhotky Highrise 2Pack Pink - GymBeam růžová XXL",
+    "name": "Kalhotky Highrise 2Pack Pink - GymBeam růžová XXL - 2pack",
     "feeds": [
       "gymbeam"
     ],
@@ -76566,17 +76402,6 @@
   },
   {
     "feed": "gymbeam",
-    "ean": "8586026393965",
-    "ean_raw": "8586026393965",
-    "sku": "98716",
-    "name": "Tepláky Utility Green - GymBeam zelená XL",
-    "feeds": [
-      "gymbeam"
-    ],
-    "occurrences": 1
-  },
-  {
-    "feed": "gymbeam",
     "ean": "8586026394054",
     "ean_raw": "8586026394054",
     "sku": "100189",
@@ -77196,7 +77021,7 @@
     "ean": "8586026395044",
     "ean_raw": "8586026395044",
     "sku": "30559",
-    "name": "Pánské Boxerky 3Pack - GymBeam černá S",
+    "name": "Pánské Boxerky 3Pack - GymBeam černá S - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -77207,7 +77032,7 @@
     "ean": "8586026395051",
     "ean_raw": "8586026395051",
     "sku": "30562",
-    "name": "Pánské Boxerky 3Pack - GymBeam černá M",
+    "name": "Pánské Boxerky 3Pack - GymBeam černá M - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -77218,7 +77043,7 @@
     "ean": "8586026395068",
     "ean_raw": "8586026395068",
     "sku": "30565",
-    "name": "Pánské Boxerky 3Pack - GymBeam černá L",
+    "name": "Pánské Boxerky 3Pack - GymBeam černá L - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -77229,7 +77054,7 @@
     "ean": "8586026395075",
     "ean_raw": "8586026395075",
     "sku": "30568",
-    "name": "Pánské Boxerky 3Pack - GymBeam černá XL",
+    "name": "Pánské Boxerky 3Pack - GymBeam černá XL - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -77240,7 +77065,7 @@
     "ean": "8586026395082",
     "ean_raw": "8586026395082",
     "sku": "30571",
-    "name": "Pánské Boxerky 3Pack - GymBeam černá XXL",
+    "name": "Pánské Boxerky 3Pack - GymBeam černá XXL - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -79129,32 +78954,21 @@
   },
   {
     "feed": "gymbeam",
-    "ean": "8586026897012",
-    "ean_raw": "8586026897012",
-    "sku": "102520",
-    "name": "Šortky 2in1 Essence Black - GymBeam černá M",
-    "feeds": [
-      "gymbeam"
-    ],
-    "occurrences": 1
-  },
-  {
-    "feed": "gymbeam",
-    "ean": "8586026897050",
-    "ean_raw": "8586026897050",
-    "sku": "102544",
-    "name": "Šortky 2in1 Essence Blue - GymBeam modrá S",
-    "feeds": [
-      "gymbeam"
-    ],
-    "occurrences": 1
-  },
-  {
-    "feed": "gymbeam",
     "ean": "8586026897067",
     "ean_raw": "8586026897067",
     "sku": "102547",
     "name": "Šortky 2in1 Essence Blue - GymBeam modrá M",
+    "feeds": [
+      "gymbeam"
+    ],
+    "occurrences": 1
+  },
+  {
+    "feed": "gymbeam",
+    "ean": "8586026897135",
+    "ean_raw": "8586026897135",
+    "sku": "102127",
+    "name": "Šortky Mesh Essence Black - GymBeam černá XL",
     "feeds": [
       "gymbeam"
     ],
@@ -79353,6 +79167,17 @@
     "ean_raw": "8586026897517",
     "sku": "102229",
     "name": "Tílko Mesh Essence Black - GymBeam černá M",
+    "feeds": [
+      "gymbeam"
+    ],
+    "occurrences": 1
+  },
+  {
+    "feed": "gymbeam",
+    "ean": "8586026897524",
+    "ean_raw": "8586026897524",
+    "sku": "102232",
+    "name": "Tílko Mesh Essence Black - GymBeam černá L",
     "feeds": [
       "gymbeam"
     ],
@@ -84453,6 +84278,17 @@
   },
   {
     "feed": "gymbeam",
+    "ean": "8586027395623",
+    "ean_raw": "8586027395623",
+    "sku": "105199",
+    "name": "Tuňák v olivovém oleji s pomerančem a skořicí - GymBeam",
+    "feeds": [
+      "gymbeam"
+    ],
+    "occurrences": 1
+  },
+  {
+    "feed": "gymbeam",
     "ean": "8586027395630",
     "ean_raw": "8586027395630",
     "sku": "105187",
@@ -85270,7 +85106,7 @@
     "ean": "8586027396668",
     "ean_raw": "8586027396668",
     "sku": "104779",
-    "name": "Ponožky GymRat 3Pack White - GymBeam multicolor S",
+    "name": "Ponožky GymRat 3Pack White - GymBeam multicolor S - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -85281,7 +85117,7 @@
     "ean": "8586027396675",
     "ean_raw": "8586027396675",
     "sku": "104782",
-    "name": "Ponožky GymRat 3Pack White - GymBeam multicolor M",
+    "name": "Ponožky GymRat 3Pack White - GymBeam multicolor M - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -85292,7 +85128,7 @@
     "ean": "8586027396682",
     "ean_raw": "8586027396682",
     "sku": "104785",
-    "name": "Ponožky GymRat 3Pack White - GymBeam multicolor L",
+    "name": "Ponožky GymRat 3Pack White - GymBeam multicolor L - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -85303,7 +85139,7 @@
     "ean": "8586027396699",
     "ean_raw": "8586027396699",
     "sku": "104788",
-    "name": "Ponožky GymRat 3Pack White - GymBeam multicolor XL",
+    "name": "Ponožky GymRat 3Pack White - GymBeam multicolor XL - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -89803,17 +89639,6 @@
     "ean_raw": "8586027402130",
     "sku": "107173",
     "name": "Pánské běžecké šortky Pulse X Black - GymBeam černá XXL",
-    "feeds": [
-      "gymbeam"
-    ],
-    "occurrences": 1
-  },
-  {
-    "feed": "gymbeam",
-    "ean": "8586027402178",
-    "ean_raw": "8586027402178",
-    "sku": "107185",
-    "name": "Pánské běžecké kalhoty Pulse X Gray - GymBeam šedá XL",
     "feeds": [
       "gymbeam"
     ],
@@ -94804,17 +94629,6 @@
   },
   {
     "feed": "gymbeam",
-    "ean": "8586027408569",
-    "ean_raw": "8586027408569",
-    "sku": "110110",
-    "name": "Sportovní podprsenka FLO Coral - GymBeam oranžová M",
-    "feeds": [
-      "gymbeam"
-    ],
-    "occurrences": 1
-  },
-  {
-    "feed": "gymbeam",
     "ean": "8586027408576",
     "ean_raw": "8586027408576",
     "sku": "110113",
@@ -96007,17 +95821,6 @@
     "ean_raw": "8586027409801",
     "sku": "108577",
     "name": "Bunda Sherpa Black - GymBeam černá L",
-    "feeds": [
-      "gymbeam"
-    ],
-    "occurrences": 1
-  },
-  {
-    "feed": "gymbeam",
-    "ean": "8586027409818",
-    "ean_raw": "8586027409818",
-    "sku": "110137",
-    "name": "Taška Sherpa Black - GymBeam černá",
     "feeds": [
       "gymbeam"
     ],
@@ -106181,7 +105984,7 @@
     "ean": "8586028134979",
     "ean_raw": "8586028134979",
     "sku": "113881",
-    "name": "Bezešvé kalhotky Comfy 3Pack Béžové - GymBeam cream XS",
+    "name": "Bezešvé kalhotky Comfy 3Pack Béžové - GymBeam cream XS - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -106192,7 +105995,7 @@
     "ean": "8586028134986",
     "ean_raw": "8586028134986",
     "sku": "113884",
-    "name": "Bezešvé kalhotky Comfy 3Pack Béžové - GymBeam cream S",
+    "name": "Bezešvé kalhotky Comfy 3Pack Béžové - GymBeam cream S - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -106203,7 +106006,7 @@
     "ean": "8586028134993",
     "ean_raw": "8586028134993",
     "sku": "113887",
-    "name": "Bezešvé kalhotky Comfy 3Pack Béžové - GymBeam cream M",
+    "name": "Bezešvé kalhotky Comfy 3Pack Béžové - GymBeam cream M - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -106214,7 +106017,7 @@
     "ean": "8586028135006",
     "ean_raw": "8586028135006",
     "sku": "113890",
-    "name": "Bezešvé kalhotky Comfy 3Pack Béžové - GymBeam cream L",
+    "name": "Bezešvé kalhotky Comfy 3Pack Béžové - GymBeam cream L - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -106225,7 +106028,7 @@
     "ean": "8586028135013",
     "ean_raw": "8586028135013",
     "sku": "113893",
-    "name": "Bezešvé kalhotky Comfy 3Pack Béžové - GymBeam cream XL",
+    "name": "Bezešvé kalhotky Comfy 3Pack Béžové - GymBeam cream XL - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -106236,7 +106039,7 @@
     "ean": "8586028135020",
     "ean_raw": "8586028135020",
     "sku": "113896",
-    "name": "Bezešvé kalhotky Comfy 3Pack Béžové - GymBeam cream XXL",
+    "name": "Bezešvé kalhotky Comfy 3Pack Béžové - GymBeam cream XXL - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -106247,7 +106050,7 @@
     "ean": "8586028135037",
     "ean_raw": "8586028135037",
     "sku": "113902",
-    "name": "Bezešvé kalhotky Comfy 3Pack Black - GymBeam černá XS",
+    "name": "Bezešvé kalhotky Comfy 3Pack Black - GymBeam černá XS - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -106258,7 +106061,7 @@
     "ean": "8586028135044",
     "ean_raw": "8586028135044",
     "sku": "113905",
-    "name": "Bezešvé kalhotky Comfy 3Pack Black - GymBeam černá S",
+    "name": "Bezešvé kalhotky Comfy 3Pack Black - GymBeam černá S - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -106269,7 +106072,7 @@
     "ean": "8586028135051",
     "ean_raw": "8586028135051",
     "sku": "113908",
-    "name": "Bezešvé kalhotky Comfy 3Pack Black - GymBeam černá M",
+    "name": "Bezešvé kalhotky Comfy 3Pack Black - GymBeam černá M - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -106280,7 +106083,7 @@
     "ean": "8586028135068",
     "ean_raw": "8586028135068",
     "sku": "113911",
-    "name": "Bezešvé kalhotky Comfy 3Pack Black - GymBeam černá L",
+    "name": "Bezešvé kalhotky Comfy 3Pack Black - GymBeam černá L - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -106291,7 +106094,7 @@
     "ean": "8586028135075",
     "ean_raw": "8586028135075",
     "sku": "113914",
-    "name": "Bezešvé kalhotky Comfy 3Pack Black - GymBeam černá XL",
+    "name": "Bezešvé kalhotky Comfy 3Pack Black - GymBeam černá XL - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -106302,7 +106105,7 @@
     "ean": "8586028135082",
     "ean_raw": "8586028135082",
     "sku": "113917",
-    "name": "Bezešvé kalhotky Comfy 3Pack Black - GymBeam černá XXL",
+    "name": "Bezešvé kalhotky Comfy 3Pack Black - GymBeam černá XXL - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -113012,7 +112815,7 @@
     "ean": "8586028592724",
     "ean_raw": "8586028592724",
     "sku": "119512",
-    "name": "Ponožky Quarter 3Pack White - GymBeam bílá S",
+    "name": "Ponožky Quarter 3Pack White - GymBeam bílá S - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -113023,7 +112826,7 @@
     "ean": "8586028592731",
     "ean_raw": "8586028592731",
     "sku": "119515",
-    "name": "Ponožky Quarter 3Pack White - GymBeam bílá M",
+    "name": "Ponožky Quarter 3Pack White - GymBeam bílá M - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -113034,7 +112837,7 @@
     "ean": "8586028592748",
     "ean_raw": "8586028592748",
     "sku": "119518",
-    "name": "Ponožky Quarter 3Pack White - GymBeam bílá L",
+    "name": "Ponožky Quarter 3Pack White - GymBeam bílá L - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -113045,7 +112848,7 @@
     "ean": "8586028592755",
     "ean_raw": "8586028592755",
     "sku": "119521",
-    "name": "Ponožky Quarter 3Pack White - GymBeam bílá XL",
+    "name": "Ponožky Quarter 3Pack White - GymBeam bílá XL - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -113056,7 +112859,7 @@
     "ean": "8586028592762",
     "ean_raw": "8586028592762",
     "sku": "119527",
-    "name": "Ponožky Quarter 3Pack Black - GymBeam černá S",
+    "name": "Ponožky Quarter 3Pack Black - GymBeam černá S - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -113067,7 +112870,7 @@
     "ean": "8586028592779",
     "ean_raw": "8586028592779",
     "sku": "119530",
-    "name": "Ponožky Quarter 3Pack Black - GymBeam černá M",
+    "name": "Ponožky Quarter 3Pack Black - GymBeam černá M - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -113078,7 +112881,7 @@
     "ean": "8586028592786",
     "ean_raw": "8586028592786",
     "sku": "119533",
-    "name": "Ponožky Quarter 3Pack Black - GymBeam černá L",
+    "name": "Ponožky Quarter 3Pack Black - GymBeam černá L - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -113089,7 +112892,7 @@
     "ean": "8586028592793",
     "ean_raw": "8586028592793",
     "sku": "119536",
-    "name": "Ponožky Quarter 3Pack Black - GymBeam černá XL",
+    "name": "Ponožky Quarter 3Pack Black - GymBeam černá XL - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -113100,7 +112903,7 @@
     "ean": "8586028592809",
     "ean_raw": "8586028592809",
     "sku": "119542",
-    "name": "Ponožky Tab 3Pack White - GymBeam bílá S",
+    "name": "Ponožky Tab 3Pack White - GymBeam bílá S - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -113111,7 +112914,7 @@
     "ean": "8586028592816",
     "ean_raw": "8586028592816",
     "sku": "119545",
-    "name": "Ponožky Tab 3Pack White - GymBeam bílá M",
+    "name": "Ponožky Tab 3Pack White - GymBeam bílá M - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -113122,7 +112925,7 @@
     "ean": "8586028592823",
     "ean_raw": "8586028592823",
     "sku": "119548",
-    "name": "Ponožky Tab 3Pack White - GymBeam bílá L",
+    "name": "Ponožky Tab 3Pack White - GymBeam bílá L - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -113133,7 +112936,7 @@
     "ean": "8586028592830",
     "ean_raw": "8586028592830",
     "sku": "119551",
-    "name": "Ponožky Tab 3Pack White - GymBeam bílá XL",
+    "name": "Ponožky Tab 3Pack White - GymBeam bílá XL - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -113144,7 +112947,7 @@
     "ean": "8586028592847",
     "ean_raw": "8586028592847",
     "sku": "119557",
-    "name": "Ponožky Tab 3Pack Black - GymBeam černá S",
+    "name": "Ponožky Tab 3Pack Black - GymBeam černá S - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -113155,7 +112958,7 @@
     "ean": "8586028592854",
     "ean_raw": "8586028592854",
     "sku": "119560",
-    "name": "Ponožky Tab 3Pack Black - GymBeam černá M",
+    "name": "Ponožky Tab 3Pack Black - GymBeam černá M - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -113166,7 +112969,7 @@
     "ean": "8586028592861",
     "ean_raw": "8586028592861",
     "sku": "119563",
-    "name": "Ponožky Tab 3Pack Black - GymBeam černá L",
+    "name": "Ponožky Tab 3Pack Black - GymBeam černá L - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -113177,7 +112980,7 @@
     "ean": "8586028592878",
     "ean_raw": "8586028592878",
     "sku": "119566",
-    "name": "Ponožky Tab 3Pack Black - GymBeam černá XL",
+    "name": "Ponožky Tab 3Pack Black - GymBeam černá XL - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -119807,6 +119610,17 @@
   },
   {
     "feed": "gymbeam",
+    "ean": "8586028764886",
+    "ean_raw": "8586028764886",
+    "sku": "120313",
+    "name": "Celer extrakt ze semen 4:1 - GymBeam 60 kaps.",
+    "feeds": [
+      "gymbeam"
+    ],
+    "occurrences": 1
+  },
+  {
+    "feed": "gymbeam",
     "ean": "8586028764909",
     "ean_raw": "8586028764909",
     "sku": "117643",
@@ -123573,6 +123387,17 @@
     "ean_raw": "8586028771280",
     "sku": "112549",
     "name": "Tuňák v olivovém oleji s jablkem, sušenými rajčaty a piripiri (čili papričkami) - GymBeam",
+    "feeds": [
+      "gymbeam"
+    ],
+    "occurrences": 1
+  },
+  {
+    "feed": "gymbeam",
+    "ean": "8586028771297",
+    "ean_raw": "8586028771297",
+    "sku": "112552",
+    "name": "Tuňák v olivovém oleji s pomerančem a skořicí - GymBeam",
     "feeds": [
       "gymbeam"
     ],
@@ -129622,7 +129447,7 @@
     "ean": "8586028780787",
     "ean_raw": "8586028780787",
     "sku": "124081",
-    "name": "Ponožky Ruffle 3Pack Pink- GymBeam multicolor S",
+    "name": "Ponožky Ruffle 3Pack Pink- GymBeam multicolor S - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -129633,7 +129458,7 @@
     "ean": "8586028780794",
     "ean_raw": "8586028780794",
     "sku": "124086",
-    "name": "Ponožky Ruffle 3Pack Pink- GymBeam multicolor M",
+    "name": "Ponožky Ruffle 3Pack Pink- GymBeam multicolor M - 3pack",
     "feeds": [
       "gymbeam"
     ],
@@ -130018,7 +129843,7 @@
     "ean": "8586028785034",
     "ean_raw": "8586028785034",
     "sku": "122206",
-    "name": "Phone Strap Black - GymBeam černá",
+    "name": "Řemínek na telefon Black - GymBeam černá",
     "feeds": [
       "gymbeam"
     ],
@@ -130789,6 +130614,17 @@
     "ean_raw": "8586028789766",
     "sku": "124381",
     "name": "Železo chelát - GymBeam - 180 kaps.",
+    "feeds": [
+      "gymbeam"
+    ],
+    "occurrences": 1
+  },
+  {
+    "feed": "gymbeam",
+    "ean": "8586028789780",
+    "ean_raw": "8586028789780",
+    "sku": "125895",
+    "name": "BIO Pizza koření bez soli - GymBeam",
     "feeds": [
       "gymbeam"
     ],
@@ -135915,17 +135751,6 @@
     "ean_raw": "8588007709789",
     "sku": "34240",
     "name": "Iron komplex - GymBeam bez příchuti 120 kaps.",
-    "feeds": [
-      "gymbeam"
-    ],
-    "occurrences": 1
-  },
-  {
-    "feed": "gymbeam",
-    "ean": "8588007709826",
-    "ean_raw": "8588007709826",
-    "sku": "35320",
-    "name": "Vitargo Energy - GymBeam",
     "feeds": [
       "gymbeam"
     ],
@@ -146647,6 +146472,28 @@
     "feeds": [
       "dafit"
     ],
+    "occurrences": 2
+  },
+  {
+    "feed": "dafit",
+    "ean": "8594190595092",
+    "ean_raw": "8594190595092",
+    "sku": "413364",
+    "name": "Dafood Granola Protein 400 g chocolate sour cherries",
+    "feeds": [
+      "dafit"
+    ],
+    "occurrences": 1
+  },
+  {
+    "feed": "dafit",
+    "ean": "8594190595108",
+    "ean_raw": "8594190595108",
+    "sku": "413360",
+    "name": "Dafood Granola Protein 400 g pistachio white chocolate",
+    "feeds": [
+      "dafit"
+    ],
     "occurrences": 1
   },
   {
@@ -146655,6 +146502,17 @@
     "ean_raw": "8594190595115",
     "sku": "356907",
     "name": "LifeLike Twister 300 g vanilla Eli",
+    "feeds": [
+      "dafit"
+    ],
+    "occurrences": 2
+  },
+  {
+    "feed": "dafit",
+    "ean": "8594190595122",
+    "ean_raw": "8594190595122",
+    "sku": "413365",
+    "name": "Dafood Granola 400 g salty granola rosemary",
     "feeds": [
       "dafit"
     ],
@@ -147696,6 +147554,17 @@
   },
   {
     "feed": "dafit",
+    "ean": "8594193929252",
+    "ean_raw": "8594193929252",
+    "sku": "411358",
+    "name": "Maxxwin Usínání a spánek 90 cps",
+    "feeds": [
+      "dafit"
+    ],
+    "occurrences": 1
+  },
+  {
+    "feed": "dafit",
     "ean": "8594193929269",
     "ean_raw": "8594193929269",
     "sku": "376594",
@@ -147777,6 +147646,28 @@
     "ean_raw": "8594205870275",
     "sku": "399425",
     "name": "Luskeeto Luštěninové Krekry 40 g řepové",
+    "feeds": [
+      "dafit"
+    ],
+    "occurrences": 1
+  },
+  {
+    "feed": "dafit",
+    "ean": "8594210560093",
+    "ean_raw": "8594210560093",
+    "sku": "411653",
+    "name": "Dafit Winter Ginger Shot rakytník a kokosová voda 60 ml",
+    "feeds": [
+      "dafit"
+    ],
+    "occurrences": 1
+  },
+  {
+    "feed": "dafit",
+    "ean": "8594210560130",
+    "ean_raw": "8594210560130",
+    "sku": "411330",
+    "name": "Dafit Winter Ginger Shot rakytník a kokosová voda 500 ml",
     "feeds": [
       "dafit"
     ],
@@ -154354,7 +154245,7 @@
     "ean": "8595697601958",
     "ean_raw": "8595697601958",
     "sku": "413371",
-    "name": "Extrifit 100% Whey Protein 16 x 30 g choco coco",
+    "name": "Extrifit 100% Whey Protein choco coco 16 x 30 g",
     "feeds": [
       "dafit"
     ],
@@ -154376,7 +154267,7 @@
     "ean": "8595697601972",
     "ean_raw": "8595697601972",
     "sku": "413375",
-    "name": "Extrifit 100% Whey Protein 16 x 30 g pistachio",
+    "name": "Extrifit 100% Whey Protein pistachio 16 x 30 g",
     "feeds": [
       "dafit"
     ],
@@ -154399,6 +154290,17 @@
     "ean_raw": "8595697602009",
     "sku": "411066",
     "name": "Extrifit 100% Whey Protein tiramisu 16 x 30 g",
+    "feeds": [
+      "dafit"
+    ],
+    "occurrences": 1
+  },
+  {
+    "feed": "dafit",
+    "ean": "8595697602016",
+    "ean_raw": "8595697602016",
+    "sku": "413367",
+    "name": "Extrifit 100% Whey Protein vanilla 16 x 30 g",
     "feeds": [
       "dafit"
     ],
@@ -155011,6 +154913,28 @@
   },
   {
     "feed": "dafit",
+    "ean": "8595697603532",
+    "ean_raw": "8595697603532",
+    "sku": "413382",
+    "name": "Extrifit Aminoprime® Electrolytes berries 12 g",
+    "feeds": [
+      "dafit"
+    ],
+    "occurrences": 1
+  },
+  {
+    "feed": "dafit",
+    "ean": "8595697603549",
+    "ean_raw": "8595697603549",
+    "sku": "413383",
+    "name": "Extrifit Aminoprime® Electrolytes lime 12 g",
+    "feeds": [
+      "dafit"
+    ],
+    "occurrences": 1
+  },
+  {
+    "feed": "dafit",
     "ean": "8595697603563",
     "ean_raw": "8595697603563",
     "sku": "411815",
@@ -155026,6 +154950,28 @@
     "ean_raw": "8595697603570",
     "sku": "411814",
     "name": "Extrifit Creafresh® cherry 360 g",
+    "feeds": [
+      "dafit"
+    ],
+    "occurrences": 1
+  },
+  {
+    "feed": "dafit",
+    "ean": "8595697603617",
+    "ean_raw": "8595697603617",
+    "sku": "413381",
+    "name": "Extrifit Aminoprime® Electrolytes 20 x 12 g berries",
+    "feeds": [
+      "dafit"
+    ],
+    "occurrences": 1
+  },
+  {
+    "feed": "dafit",
+    "ean": "8595697603624",
+    "ean_raw": "8595697603624",
+    "sku": "413380",
+    "name": "Extrifit Aminoprime® Electrolytes 20 x 12 g lime",
     "feeds": [
       "dafit"
     ],
@@ -157578,17 +157524,6 @@
     "ean_raw": "9421023628957",
     "sku": "39181",
     "name": "MGO™ 250+ Manuka med - Manuka Health",
-    "feeds": [
-      "gymbeam"
-    ],
-    "occurrences": 1
-  },
-  {
-    "feed": "gymbeam",
-    "ean": "9421023628971",
-    "ean_raw": "9421023628971",
-    "sku": "39187",
-    "name": "MGO™ 400+ Manuka med - Manuka Health",
     "feeds": [
       "gymbeam"
     ],

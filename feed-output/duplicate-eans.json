@@ -1062,6 +1062,30 @@
     ]
   },
   {
+    "ean": "5060751999300",
+    "feeds": [
+      "dafit",
+      "gymbeam"
+    ],
+    "occurrences": 2,
+    "products": [
+      {
+        "feed": "dafit",
+        "ean": "5060751999300",
+        "ean_raw": "5060751999300",
+        "sku": "409957",
+        "name": "Optimum Nutrition Electrolyte Powder orange 264 g"
+      },
+      {
+        "feed": "gymbeam",
+        "ean": "5060751999300",
+        "ean_raw": "5060751999300",
+        "sku": "125484",
+        "name": "Electrolyte powder - Optimum Nutrition pomeranč"
+      }
+    ]
+  },
+  {
     "ean": "627933026558",
     "feeds": [
       "dafit",
@@ -1826,6 +1850,52 @@
         "ean_raw": "8594159534728",
         "sku": "8052",
         "name": "Tribu ZMA - Amix bez příchuti"
+      }
+    ]
+  },
+  {
+    "ean": "8594190595085",
+    "feeds": [
+      "dafit"
+    ],
+    "occurrences": 2,
+    "products": [
+      {
+        "feed": "dafit",
+        "ean": "8594190595085",
+        "ean_raw": "8594190595085",
+        "sku": "349014",
+        "name": "LifeLike Pretzel twister 300 g"
+      },
+      {
+        "feed": "dafit",
+        "ean": "8594190595085",
+        "ean_raw": "8594190595085",
+        "sku": "413363",
+        "name": "Dafood Granola Protein 400 g crunchy granola nuts"
+      }
+    ]
+  },
+  {
+    "ean": "8594190595115",
+    "feeds": [
+      "dafit"
+    ],
+    "occurrences": 2,
+    "products": [
+      {
+        "feed": "dafit",
+        "ean": "8594190595115",
+        "ean_raw": "8594190595115",
+        "sku": "356907",
+        "name": "LifeLike Twister 300 g vanilla Eli"
+      },
+      {
+        "feed": "dafit",
+        "ean": "8594190595115",
+        "ean_raw": "8594190595115",
+        "sku": "413361",
+        "name": "Dafood Granola Protein 400 g coconut white chocolate"
       }
     ]
   },
