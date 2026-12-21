@@ -9174,30 +9174,6 @@
     ]
   },
   {
-    "ean": "5060751998044",
-    "feeds": [
-      "dafit",
-      "gymbeam"
-    ],
-    "occurrences": 2,
-    "products": [
-      {
-        "feed": "dafit",
-        "ean": "5060751998044",
-        "ean_raw": "5060751998044",
-        "sku": "400263",
-        "name": "Optimum Nutrition Electrolyte Powder lemon 264 g"
-      },
-      {
-        "feed": "gymbeam",
-        "ean": "5060751998044",
-        "ean_raw": "5060751998044",
-        "sku": "125481",
-        "name": "Electrolyte powder - Optimum Nutrition citrón"
-      }
-    ]
-  },
-  {
     "ean": "5060751998082",
     "feeds": [
       "dafit",
@@ -46925,20 +46901,13 @@
       "dafit",
       "kulturistika"
     ],
-    "occurrences": 3,
+    "occurrences": 2,
     "products": [
       {
         "feed": "dafit",
         "ean": "8595612010698",
         "ean_raw": "8595612010698",
         "sku": "347825",
-        "name": "ATP Vitality Gelatina Caps 100 tob"
-      },
-      {
-        "feed": "dafit",
-        "ean": "8595612010698",
-        "ean_raw": "8595612010698",
-        "sku": "406873",
         "name": "ATP Vitality Gelatina Caps 100 tob"
       },
       {
@@ -47599,29 +47568,6 @@
     ]
   },
   {
-    "ean": "8595612013613",
-    "feeds": [
-      "dafit"
-    ],
-    "occurrences": 2,
-    "products": [
-      {
-        "feed": "dafit",
-        "ean": "8595612013613",
-        "ean_raw": "8595612013613",
-        "sku": "390039",
-        "name": "ATP Nutrition Skimmed Milk High Protein Low Fat 300 g Sušené odtučněné mléko"
-      },
-      {
-        "feed": "dafit",
-        "ean": "8595612013613",
-        "ean_raw": "8595612013613",
-        "sku": "408423",
-        "name": "ATP Nutrition Skimmed Milk High Protein Low Fat 300 g Sušené odtučněné mléko"
-      }
-    ]
-  },
-  {
     "ean": "8595612013675",
     "feeds": [
       "dafit",
@@ -47690,66 +47636,6 @@
         "ean_raw": "8595612013736",
         "sku": "27977",
         "name": "ATP Pure Erythritol Sweetener - 750g"
-      }
-    ]
-  },
-  {
-    "ean": "8595612014009",
-    "feeds": [
-      "dafit"
-    ],
-    "occurrences": 2,
-    "products": [
-      {
-        "feed": "dafit",
-        "ean": "8595612014009",
-        "ean_raw": "8595612014009",
-        "sku": "396163",
-        "name": "ATP Vitality Ginger Extract + Vitamin C 90 tob"
-      },
-      {
-        "feed": "dafit",
-        "ean": "8595612014009",
-        "ean_raw": "8595612014009",
-        "sku": "406594",
-        "name": "ATP Vitality Ginger Extract + Vitamin C 90 tob"
-      }
-    ]
-  },
-  {
-    "ean": "8595612014627",
-    "feeds": [
-      "dafit"
-    ],
-    "occurrences": 4,
-    "products": [
-      {
-        "feed": "dafit",
-        "ean": "8595612014627",
-        "ean_raw": "8595612014627",
-        "sku": "402375",
-        "name": "ATP Vitality K2 MK-7 200µg 90 tob"
-      },
-      {
-        "feed": "dafit",
-        "ean": "8595612014627",
-        "ean_raw": "8595612014627",
-        "sku": "405606",
-        "name": "ATP Vitality K2 MK-7 200µg 90 tob"
-      },
-      {
-        "feed": "dafit",
-        "ean": "8595612014627",
-        "ean_raw": "8595612014627",
-        "sku": "406603",
-        "name": "ATP Vitality K2 MK-7 200µg 90 tob"
-      },
-      {
-        "feed": "dafit",
-        "ean": "8595612014627",
-        "ean_raw": "8595612014627",
-        "sku": "410479",
-        "name": "ATP Vitality K2 MK-7 200µg 90 tob"
       }
     ]
   },
@@ -50030,6 +49916,78 @@
         "ean_raw": "8595688400713",
         "sku": "14084",
         "name": "Prom-in Pentha Pro Complete Natural 2500g - jahodová zmrzlina"
+      }
+    ]
+  },
+  {
+    "ean": "8595688400867",
+    "feeds": [
+      "dafit",
+      "kulturistika"
+    ],
+    "occurrences": 2,
+    "products": [
+      {
+        "feed": "dafit",
+        "ean": "8595688400867",
+        "ean_raw": "8595688400867",
+        "sku": "339945",
+        "name": "PROM-IN CFM Pure Performance 2250 g"
+      },
+      {
+        "feed": "kulturistika",
+        "ean": "8595688400867",
+        "ean_raw": "8595688400867",
+        "sku": "58928",
+        "name": "Prom-in CFM Pure Performance 2250g - slaný karamel"
+      }
+    ]
+  },
+  {
+    "ean": "8595688400881",
+    "feeds": [
+      "dafit",
+      "kulturistika"
+    ],
+    "occurrences": 2,
+    "products": [
+      {
+        "feed": "dafit",
+        "ean": "8595688400881",
+        "ean_raw": "8595688400881",
+        "sku": "348710",
+        "name": "Prom-In CFM Pure Performance 30 g slaný karamel"
+      },
+      {
+        "feed": "kulturistika",
+        "ean": "8595688400881",
+        "ean_raw": "8595688400881",
+        "sku": "58930",
+        "name": "Prom-in CFM Pure Performance 30g - slaný karamel"
+      }
+    ]
+  },
+  {
+    "ean": "8595688400904",
+    "feeds": [
+      "dafit",
+      "kulturistika"
+    ],
+    "occurrences": 2,
+    "products": [
+      {
+        "feed": "dafit",
+        "ean": "8595688400904",
+        "ean_raw": "8595688400904",
+        "sku": "339946",
+        "name": "Prom-In CFM Pure Performance slaný karamel 1000 g"
+      },
+      {
+        "feed": "kulturistika",
+        "ean": "8595688400904",
+        "ean_raw": "8595688400904",
+        "sku": "58929",
+        "name": "Prom-in CFM Pure Performance 1000g - slaný karamel"
       }
     ]
   },
