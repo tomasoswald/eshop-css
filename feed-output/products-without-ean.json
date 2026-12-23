@@ -26771,6 +26771,13 @@
     "feed": "dafit",
     "ean": "",
     "ean_raw": "",
+    "sku": "",
+    "name": ""
+  },
+  {
+    "feed": "dafit",
+    "ean": "",
+    "ean_raw": "",
     "sku": "189233",
     "name": "Extrifit Key ring orange/black Extrifit"
   },
@@ -45288,20 +45295,6 @@
     "ean_raw": "218021",
     "sku": "34549",
     "name": "Sportovní Top Ultrafit Heather Pink - GymBeam růžová XS"
-  },
-  {
-    "feed": "gymbeam",
-    "ean": "",
-    "ean_raw": "218211",
-    "sku": "34624",
-    "name": "Dámské legíny Fave Dusty Rose - GymBeam růžová XS"
-  },
-  {
-    "feed": "gymbeam",
-    "ean": "",
-    "ean_raw": "218311",
-    "sku": "34654",
-    "name": "Sportovní Podprsenka Fave Dusty Rose - GymBeam růžová XS"
   },
   {
     "feed": "gymbeam",

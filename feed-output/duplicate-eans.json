@@ -8838,54 +8838,6 @@
     ]
   },
   {
-    "ean": "5060469989303",
-    "feeds": [
-      "gymbeam",
-      "kulturistika"
-    ],
-    "occurrences": 2,
-    "products": [
-      {
-        "feed": "kulturistika",
-        "ean": "5060469989303",
-        "ean_raw": "5060469989303",
-        "sku": "2667",
-        "name": "Optimum Gold Standard 100% Whey 4540g - dvojitá čokoláda"
-      },
-      {
-        "feed": "gymbeam",
-        "ean": "5060469989303",
-        "ean_raw": "5060469989303",
-        "sku": "4290",
-        "name": "Protein 100% Whey Gold Standard - Optimum Nutrition dvojitá bohatá čokoláda"
-      }
-    ]
-  },
-  {
-    "ean": "5060469989310",
-    "feeds": [
-      "gymbeam",
-      "kulturistika"
-    ],
-    "occurrences": 2,
-    "products": [
-      {
-        "feed": "kulturistika",
-        "ean": "5060469989310",
-        "ean_raw": "5060469989310",
-        "sku": "2243",
-        "name": "Optimum Gold Standard 100% Whey 4540g - vanilka"
-      },
-      {
-        "feed": "gymbeam",
-        "ean": "5060469989310",
-        "ean_raw": "5060469989310",
-        "sku": "4294",
-        "name": "Protein 100% Whey Gold Standard - Optimum Nutrition vanilková zmrzlina"
-      }
-    ]
-  },
-  {
     "ean": "5060751990659",
     "feeds": [
       "dafit",
@@ -32668,30 +32620,6 @@
     ]
   },
   {
-    "ean": "8594073177353",
-    "feeds": [
-      "gymbeam",
-      "kulturistika"
-    ],
-    "occurrences": 2,
-    "products": [
-      {
-        "feed": "kulturistika",
-        "ean": "8594073177353",
-        "ean_raw": "8594073177353",
-        "sku": "2739",
-        "name": "Nutrend Deluxe Protein Bar 60g - čokoládové brownies"
-      },
-      {
-        "feed": "gymbeam",
-        "ean": "8594073177353",
-        "ean_raw": "8594073177353",
-        "sku": "3597",
-        "name": "Proteinová tyčinka Deluxe 60 g - Nutrend čokoládové brownie"
-      }
-    ]
-  },
-  {
     "ean": "8594073177360",
     "feeds": [
       "gymbeam",
@@ -45365,13 +45293,20 @@
       "dafit",
       "kulturistika"
     ],
-    "occurrences": 2,
+    "occurrences": 3,
     "products": [
       {
         "feed": "dafit",
         "ean": "8595098008592",
         "ean_raw": "8595098008592",
         "sku": "52555",
+        "name": "Prom-In Hydro Optimal Whey 2250 g banán"
+      },
+      {
+        "feed": "dafit",
+        "ean": "8595098008592",
+        "ean_raw": "8595098008592",
+        "sku": "413824",
         "name": "Prom-In Hydro Optimal Whey 2250 g banán"
       },
       {
