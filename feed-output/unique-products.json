@@ -2845,17 +2845,6 @@
   },
   {
     "feed": "gymbeam",
-    "ean": "194513898008",
-    "ean_raw": "194513898008",
-    "sku": "77773",
-    "name": "Kompresní tričko HG Armour Comp LS Grey - Under Armour šedá XL",
-    "feeds": [
-      "gymbeam"
-    ],
-    "occurrences": 1
-  },
-  {
-    "feed": "gymbeam",
     "ean": "194513899678",
     "ean_raw": "194513899678",
     "sku": "87382",
@@ -33448,9 +33437,10 @@
     "sku": "409957",
     "name": "Optimum Nutrition Electrolyte Powder orange 264 g",
     "feeds": [
-      "dafit"
+      "dafit",
+      "gymbeam"
     ],
-    "occurrences": 1
+    "occurrences": 2
   },
   {
     "feed": "kulturistika",
@@ -47765,6 +47755,17 @@
     "ean_raw": "5907695539837",
     "sku": "57385",
     "name": "HMS Olympijský kotouč TOH25 - 25kg",
+    "feeds": [
+      "kulturistika"
+    ],
+    "occurrences": 1
+  },
+  {
+    "feed": "kulturistika",
+    "ean": "5907695540239",
+    "ean_raw": "5907695540239",
+    "sku": "58937",
+    "name": "HMS Stojan na činky s podložkami Premium STR23",
     "feeds": [
       "kulturistika"
     ],
@@ -101572,17 +101573,6 @@
   },
   {
     "feed": "gymbeam",
-    "ean": "8586024625075",
-    "ean_raw": "8586024625075",
-    "sku": "80869",
-    "name": "Dámské tílko MERINO I Tank Black - STRIX černá XL",
-    "feeds": [
-      "gymbeam"
-    ],
-    "occurrences": 1
-  },
-  {
-    "feed": "gymbeam",
     "ean": "8586024625143",
     "ean_raw": "8586024625143",
     "sku": "82111",
@@ -102584,17 +102574,6 @@
   },
   {
     "feed": "gymbeam",
-    "ean": "8586024626195",
-    "ean_raw": "8586024626195",
-    "sku": "78526",
-    "name": "Dámská mikina se zipem Limitless Aquamarine - GymBeam modrá M",
-    "feeds": [
-      "gymbeam"
-    ],
-    "occurrences": 1
-  },
-  {
-    "feed": "gymbeam",
     "ean": "8586024626201",
     "ean_raw": "8586024626201",
     "sku": "78529",
@@ -102610,17 +102589,6 @@
     "ean_raw": "8586024626256",
     "sku": "78478",
     "name": "Dámské tepláky Limitless Aquamarine - GymBeam modrá M",
-    "feeds": [
-      "gymbeam"
-    ],
-    "occurrences": 1
-  },
-  {
-    "feed": "gymbeam",
-    "ean": "8586024626263",
-    "ean_raw": "8586024626263",
-    "sku": "78481",
-    "name": "Dámské tepláky Limitless Aquamarine - GymBeam modrá S",
     "feeds": [
       "gymbeam"
     ],
@@ -119678,17 +119646,6 @@
   },
   {
     "feed": "gymbeam",
-    "ean": "8586025628846",
-    "ean_raw": "8586025628846",
-    "sku": "76132",
-    "name": "Mikina se zipem Limitless Eucalypt - GymBeam zelená XL",
-    "feeds": [
-      "gymbeam"
-    ],
-    "occurrences": 1
-  },
-  {
-    "feed": "gymbeam",
     "ean": "8586025628853",
     "ean_raw": "8586025628853",
     "sku": "76129",
@@ -124749,17 +124706,6 @@
   },
   {
     "feed": "gymbeam",
-    "ean": "8586026389425",
-    "ean_raw": "8586026389425",
-    "sku": "97942",
-    "name": "Běžecká bunda Pulse Vetiver - GymBeam zelená XXL",
-    "feeds": [
-      "gymbeam"
-    ],
-    "occurrences": 1
-  },
-  {
-    "feed": "gymbeam",
     "ean": "8586026389432",
     "ean_raw": "8586026389432",
     "sku": "95080",
@@ -124797,17 +124743,6 @@
     "ean_raw": "8586026389463",
     "sku": "97969",
     "name": "Běžecká bunda Pulse Orange - GymBeam oranžová M",
-    "feeds": [
-      "gymbeam"
-    ],
-    "occurrences": 1
-  },
-  {
-    "feed": "gymbeam",
-    "ean": "8586026389470",
-    "ean_raw": "8586026389470",
-    "sku": "97966",
-    "name": "Běžecká bunda Pulse Orange - GymBeam oranžová L",
     "feeds": [
       "gymbeam"
     ],
@@ -127620,17 +127555,6 @@
   },
   {
     "feed": "gymbeam",
-    "ean": "8586026394023",
-    "ean_raw": "8586026394023",
-    "sku": "98737",
-    "name": "Tepláky Utility Brown - GymBeam hnědá XL",
-    "feeds": [
-      "gymbeam"
-    ],
-    "occurrences": 1
-  },
-  {
-    "feed": "gymbeam",
     "ean": "8586026394054",
     "ean_raw": "8586026394054",
     "sku": "100189",
@@ -128295,6 +128219,17 @@
     "ean_raw": "8586026395105",
     "sku": "98911",
     "name": "Mikina Unity Blue - GymBeam modrá M",
+    "feeds": [
+      "gymbeam"
+    ],
+    "occurrences": 1
+  },
+  {
+    "feed": "gymbeam",
+    "ean": "8586026395198",
+    "ean_raw": "8586026395198",
+    "sku": "98923",
+    "name": "Mikina Unity Black - GymBeam černá XXL",
     "feeds": [
       "gymbeam"
     ],
@@ -129647,7 +129582,7 @@
     "ean": "8586026895469",
     "ean_raw": "8586026895469",
     "sku": "62836",
-    "name": "Glowy Hair - BeastPink + dárky 90 kaps.",
+    "name": "Glowy Hair - BeastPink 90 kaps.",
     "feeds": [
       "gymbeam"
     ],
@@ -130143,6 +130078,17 @@
     "ean_raw": "8586026896985",
     "sku": "104692",
     "name": "ASAP 50% Protein Bar – GymBeam jahoda",
+    "feeds": [
+      "gymbeam"
+    ],
+    "occurrences": 1
+  },
+  {
+    "feed": "gymbeam",
+    "ean": "8586026897128",
+    "ean_raw": "8586026897128",
+    "sku": "102124",
+    "name": "Šortky Mesh Essence Black - GymBeam černá L",
     "feeds": [
       "gymbeam"
     ],
@@ -161060,6 +161006,17 @@
   },
   {
     "feed": "gymbeam",
+    "ean": "8586028132647",
+    "ean_raw": "8586028132647",
+    "sku": "114568",
+    "name": "Dámské legíny Prime Black - GymBeam černá XXL",
+    "feeds": [
+      "gymbeam"
+    ],
+    "occurrences": 1
+  },
+  {
+    "feed": "gymbeam",
     "ean": "8586028132654",
     "ean_raw": "8586028132654",
     "sku": "114574",
@@ -171851,6 +171808,17 @@
   },
   {
     "feed": "gymbeam",
+    "ean": "8586028598870",
+    "ean_raw": "8586028598870",
+    "sku": "117907",
+    "name": "Dámské legíny NEO Iron - GymBeam šedá XS",
+    "feeds": [
+      "gymbeam"
+    ],
+    "occurrences": 1
+  },
+  {
+    "feed": "gymbeam",
     "ean": "8586028598887",
     "ean_raw": "8586028598887",
     "sku": "117910",
@@ -173428,6 +173396,17 @@
     "ean_raw": "8586028761151",
     "sku": "116092",
     "name": "Beetroot shot - GymBeam lesní ovoce",
+    "feeds": [
+      "gymbeam"
+    ],
+    "occurrences": 1
+  },
+  {
+    "feed": "gymbeam",
+    "ean": "8586028761182",
+    "ean_raw": "8586028761182",
+    "sku": "123403",
+    "name": "Kolagen pro ženy (Pink Aura) - GymBeam pomeranč grapefruit",
     "feeds": [
       "gymbeam"
     ],
@@ -182642,6 +182621,17 @@
   },
   {
     "feed": "gymbeam",
+    "ean": "8586028775288",
+    "ean_raw": "8586028775288",
+    "sku": "125346",
+    "name": "DAO Complex - GymBeam 60 kaps.",
+    "feeds": [
+      "gymbeam"
+    ],
+    "occurrences": 1
+  },
+  {
+    "feed": "gymbeam",
     "ean": "8586028775295",
     "ean_raw": "8586028775295",
     "sku": "121582",
@@ -183922,6 +183912,17 @@
     "ean_raw": "8586028776810",
     "sku": "122437",
     "name": "Sada čelenek - GymBeam multicolor",
+    "feeds": [
+      "gymbeam"
+    ],
+    "occurrences": 1
+  },
+  {
+    "feed": "gymbeam",
+    "ean": "8586028776858",
+    "ean_raw": "8586028776858",
+    "sku": "124181",
+    "name": "Vitamín C + D3 1000 IU - GymBeam 90 kaps.",
     "feeds": [
       "gymbeam"
     ],
@@ -232711,7 +232712,7 @@
       "dafit",
       "kulturistika"
     ],
-    "occurrences": 3
+    "occurrences": 2
   },
   {
     "feed": "dafit",
@@ -248208,17 +248209,6 @@
     "ean": "9421023629015",
     "ean_raw": "9421023629015",
     "sku": "39196",
-    "name": "MGO™ 550+ Manuka med - Manuka Health",
-    "feeds": [
-      "gymbeam"
-    ],
-    "occurrences": 1
-  },
-  {
-    "feed": "gymbeam",
-    "ean": "9421023629244",
-    "ean_raw": "9421023629244",
-    "sku": "39199",
     "name": "MGO™ 550+ Manuka med - Manuka Health",
     "feeds": [
       "gymbeam"

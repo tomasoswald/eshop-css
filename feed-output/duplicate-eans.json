@@ -9510,6 +9510,30 @@
     ]
   },
   {
+    "ean": "5060751999300",
+    "feeds": [
+      "dafit",
+      "gymbeam"
+    ],
+    "occurrences": 2,
+    "products": [
+      {
+        "feed": "dafit",
+        "ean": "5060751999300",
+        "ean_raw": "5060751999300",
+        "sku": "409957",
+        "name": "Optimum Nutrition Electrolyte Powder orange 264 g"
+      },
+      {
+        "feed": "gymbeam",
+        "ean": "5060751999300",
+        "ean_raw": "5060751999300",
+        "sku": "125484",
+        "name": "Electrolyte powder - Optimum Nutrition pomeranč"
+      }
+    ]
+  },
+  {
     "ean": "5601203151121",
     "feeds": [
       "dafit",
@@ -45293,20 +45317,13 @@
       "dafit",
       "kulturistika"
     ],
-    "occurrences": 3,
+    "occurrences": 2,
     "products": [
       {
         "feed": "dafit",
         "ean": "8595098008592",
         "ean_raw": "8595098008592",
         "sku": "52555",
-        "name": "Prom-In Hydro Optimal Whey 2250 g banán"
-      },
-      {
-        "feed": "dafit",
-        "ean": "8595098008592",
-        "ean_raw": "8595098008592",
-        "sku": "413824",
         "name": "Prom-In Hydro Optimal Whey 2250 g banán"
       },
       {
