@@ -33437,10 +33437,9 @@
     "sku": "409957",
     "name": "Optimum Nutrition Electrolyte Powder orange 264 g",
     "feeds": [
-      "dafit",
-      "gymbeam"
+      "dafit"
     ],
-    "occurrences": 2
+    "occurrences": 1
   },
   {
     "feed": "kulturistika",
@@ -73228,17 +73227,6 @@
   },
   {
     "feed": "gymbeam",
-    "ean": "709402435136",
-    "ean_raw": "709402435136",
-    "sku": "66604",
-    "name": "Mikina Code Run The City Black - SQUATWOLF černá M",
-    "feeds": [
-      "gymbeam"
-    ],
-    "occurrences": 1
-  },
-  {
-    "feed": "gymbeam",
     "ean": "709402435143",
     "ean_raw": "709402435143",
     "sku": "66607",
@@ -86066,10 +86054,9 @@
     "sku": "7598",
     "name": "Nutrex Lipo 6 Black - 120 kapslí",
     "feeds": [
-      "gymbeam",
       "kulturistika"
     ],
-    "occurrences": 2
+    "occurrences": 1
   },
   {
     "feed": "gymbeam",
@@ -96238,17 +96225,6 @@
   },
   {
     "feed": "gymbeam",
-    "ean": "8586022216572",
-    "ean_raw": "8586022216572",
-    "sku": "62185",
-    "name": "Fitness opasek celokožený brown - GymBeam hnědá L",
-    "feeds": [
-      "gymbeam"
-    ],
-    "occurrences": 1
-  },
-  {
-    "feed": "gymbeam",
     "ean": "8586022216589",
     "ean_raw": "8586022216589",
     "sku": "62188",
@@ -103073,17 +103049,6 @@
     "ean_raw": "8586024626782",
     "sku": "80386",
     "name": "Dámské legíny Limitless Black - GymBeam černá XXL",
-    "feeds": [
-      "gymbeam"
-    ],
-    "occurrences": 1
-  },
-  {
-    "feed": "gymbeam",
-    "ean": "8586024626799",
-    "ean_raw": "8586024626799",
-    "sku": "80389",
-    "name": "Dámské legíny Limitless Eucalypt - GymBeam zelená XXL",
     "feeds": [
       "gymbeam"
     ],
@@ -110047,17 +110012,6 @@
     "ean_raw": "8586025611596",
     "sku": "67129",
     "name": "Dámské tepláky TRN grey - GymBeam šedá L",
-    "feeds": [
-      "gymbeam"
-    ],
-    "occurrences": 1
-  },
-  {
-    "feed": "gymbeam",
-    "ean": "8586025611633",
-    "ean_raw": "8586025611633",
-    "sku": "82822",
-    "name": "Dámský overal Hyper Shadow - BeastPink šedá L",
     "feeds": [
       "gymbeam"
     ],
@@ -124783,17 +124737,6 @@
   },
   {
     "feed": "gymbeam",
-    "ean": "8586026389579",
-    "ean_raw": "8586026389579",
-    "sku": "98002",
-    "name": "Běžecká mikina 1/2 Zip Pulse Vetiver - GymBeam zelená L",
-    "feeds": [
-      "gymbeam"
-    ],
-    "occurrences": 1
-  },
-  {
-    "feed": "gymbeam",
     "ean": "8586026389609",
     "ean_raw": "8586026389609",
     "sku": "97996",
@@ -125557,17 +125500,6 @@
     "ean_raw": "8586026390605",
     "sku": "98062",
     "name": "Běžecké šortky 2v1 Pulse Vetiver - GymBeam zelená S",
-    "feeds": [
-      "gymbeam"
-    ],
-    "occurrences": 1
-  },
-  {
-    "feed": "gymbeam",
-    "ean": "8586026390643",
-    "ean_raw": "8586026390643",
-    "sku": "98050",
-    "name": "Běžecké šortky 2v1 Pulse Vetiver - GymBeam zelená XXL",
     "feeds": [
       "gymbeam"
     ],
@@ -128864,17 +128796,6 @@
   },
   {
     "feed": "gymbeam",
-    "ean": "8586026397703",
-    "ean_raw": "8586026397703",
-    "sku": "101389",
-    "name": "Sportovní podprsenka Seamless String Black - STRIX černá XS",
-    "feeds": [
-      "gymbeam"
-    ],
-    "occurrences": 1
-  },
-  {
-    "feed": "gymbeam",
     "ean": "8586026397772",
     "ean_raw": "8586026397772",
     "sku": "99415",
@@ -130078,17 +129999,6 @@
     "ean_raw": "8586026896985",
     "sku": "104692",
     "name": "ASAP 50% Protein Bar – GymBeam jahoda",
-    "feeds": [
-      "gymbeam"
-    ],
-    "occurrences": 1
-  },
-  {
-    "feed": "gymbeam",
-    "ean": "8586026897128",
-    "ean_raw": "8586026897128",
-    "sku": "102124",
-    "name": "Šortky Mesh Essence Black - GymBeam černá L",
     "feeds": [
       "gymbeam"
     ],
@@ -138478,17 +138388,6 @@
   },
   {
     "feed": "gymbeam",
-    "ean": "8586027391212",
-    "ean_raw": "8586027391212",
-    "sku": "104596",
-    "name": "MoiMüv Protein Bar - GymBeam křupavý karamel",
-    "feeds": [
-      "gymbeam"
-    ],
-    "occurrences": 1
-  },
-  {
-    "feed": "gymbeam",
     "ean": "8586027391236",
     "ean_raw": "8586027391236",
     "sku": "105046",
@@ -138515,17 +138414,6 @@
     "ean_raw": "8586027391250",
     "sku": "105040",
     "name": "Sýrový snack Just Cheese - GymBeam originál",
-    "feeds": [
-      "gymbeam"
-    ],
-    "occurrences": 1
-  },
-  {
-    "feed": "gymbeam",
-    "ean": "8586027391267",
-    "ean_raw": "8586027391267",
-    "sku": "104602",
-    "name": "MoiMüv Protein Bar - GymBeam křupavý karamel",
     "feeds": [
       "gymbeam"
     ],
@@ -147355,17 +147243,6 @@
   },
   {
     "feed": "gymbeam",
-    "ean": "8586027403618",
-    "ean_raw": "8586027403618",
-    "sku": "112351",
-    "name": "Dámský overal GymBabe Bloom - GymBeam růžová XL",
-    "feeds": [
-      "gymbeam"
-    ],
-    "occurrences": 1
-  },
-  {
-    "feed": "gymbeam",
     "ean": "8586027403625",
     "ean_raw": "8586027403625",
     "sku": "112357",
@@ -154901,17 +154778,6 @@
   },
   {
     "feed": "gymbeam",
-    "ean": "8586028121962",
-    "ean_raw": "8586028121962",
-    "sku": "109819",
-    "name": "Dámské tričko s dlouhým rukávem Aura Roux - GymBeam růžová XL",
-    "feeds": [
-      "gymbeam"
-    ],
-    "occurrences": 1
-  },
-  {
-    "feed": "gymbeam",
     "ean": "8586028121979",
     "ean_raw": "8586028121979",
     "sku": "109822",
@@ -160999,17 +160865,6 @@
     "ean_raw": "8586028132630",
     "sku": "114565",
     "name": "Dámské legíny Prime Black - GymBeam černá XL",
-    "feeds": [
-      "gymbeam"
-    ],
-    "occurrences": 1
-  },
-  {
-    "feed": "gymbeam",
-    "ean": "8586028132647",
-    "ean_raw": "8586028132647",
-    "sku": "114568",
-    "name": "Dámské legíny Prime Black - GymBeam černá XXL",
     "feeds": [
       "gymbeam"
     ],
@@ -211196,10 +211051,9 @@
     "sku": "25913",
     "name": "Wolfberry Ghí - 1000ml",
     "feeds": [
-      "gymbeam",
       "kulturistika"
     ],
-    "occurrences": 2
+    "occurrences": 1
   },
   {
     "feed": "kulturistika",
@@ -233943,7 +233797,7 @@
       "dafit",
       "kulturistika"
     ],
-    "occurrences": 3
+    "occurrences": 2
   },
   {
     "feed": "dafit",
@@ -234674,7 +234528,7 @@
     "feeds": [
       "dafit"
     ],
-    "occurrences": 2
+    "occurrences": 1
   },
   {
     "feed": "dafit",
@@ -235062,7 +234916,7 @@
     "feeds": [
       "dafit"
     ],
-    "occurrences": 2
+    "occurrences": 1
   },
   {
     "feed": "dafit",
@@ -235381,7 +235235,7 @@
     "feeds": [
       "dafit"
     ],
-    "occurrences": 4
+    "occurrences": 1
   },
   {
     "feed": "dafit",

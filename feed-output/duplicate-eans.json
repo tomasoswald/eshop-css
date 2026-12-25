@@ -9510,30 +9510,6 @@
     ]
   },
   {
-    "ean": "5060751999300",
-    "feeds": [
-      "dafit",
-      "gymbeam"
-    ],
-    "occurrences": 2,
-    "products": [
-      {
-        "feed": "dafit",
-        "ean": "5060751999300",
-        "ean_raw": "5060751999300",
-        "sku": "409957",
-        "name": "Optimum Nutrition Electrolyte Powder orange 264 g"
-      },
-      {
-        "feed": "gymbeam",
-        "ean": "5060751999300",
-        "ean_raw": "5060751999300",
-        "sku": "125484",
-        "name": "Electrolyte powder - Optimum Nutrition pomeranč"
-      }
-    ]
-  },
-  {
     "ean": "5601203151121",
     "feeds": [
       "dafit",
@@ -27958,30 +27934,6 @@
     ]
   },
   {
-    "ean": "857839006983",
-    "feeds": [
-      "gymbeam",
-      "kulturistika"
-    ],
-    "occurrences": 2,
-    "products": [
-      {
-        "feed": "kulturistika",
-        "ean": "857839006983",
-        "ean_raw": "857839006983",
-        "sku": "7598",
-        "name": "Nutrex Lipo 6 Black - 120 kapslí"
-      },
-      {
-        "feed": "gymbeam",
-        "ean": "857839006983",
-        "ean_raw": "857839006983",
-        "sku": "139",
-        "name": "Lipo 6 Black - Nutrex bez příchuti 120 kaps."
-      }
-    ]
-  },
-  {
     "ean": "8583130036122",
     "feeds": [
       "gymbeam",
@@ -32976,30 +32928,6 @@
         "ean_raw": "8594158030399",
         "sku": "86266",
         "name": "Kandovaný zázvor - Wolfberry"
-      }
-    ]
-  },
-  {
-    "ean": "8594158032119",
-    "feeds": [
-      "gymbeam",
-      "kulturistika"
-    ],
-    "occurrences": 2,
-    "products": [
-      {
-        "feed": "kulturistika",
-        "ean": "8594158032119",
-        "ean_raw": "8594158032119",
-        "sku": "25913",
-        "name": "Wolfberry Ghí - 1000ml"
-      },
-      {
-        "feed": "gymbeam",
-        "ean": "8594158032119",
-        "ean_raw": "8594158032119",
-        "sku": "33082",
-        "name": "Ghi - Wolfberry"
       }
     ]
   },
@@ -46877,20 +46805,13 @@
       "dafit",
       "kulturistika"
     ],
-    "occurrences": 3,
+    "occurrences": 2,
     "products": [
       {
         "feed": "dafit",
         "ean": "8595612010698",
         "ean_raw": "8595612010698",
         "sku": "347825",
-        "name": "ATP Vitality Gelatina Caps 100 tob"
-      },
-      {
-        "feed": "dafit",
-        "ean": "8595612010698",
-        "ean_raw": "8595612010698",
-        "sku": "406873",
         "name": "ATP Vitality Gelatina Caps 100 tob"
       },
       {
@@ -47551,29 +47472,6 @@
     ]
   },
   {
-    "ean": "8595612013613",
-    "feeds": [
-      "dafit"
-    ],
-    "occurrences": 2,
-    "products": [
-      {
-        "feed": "dafit",
-        "ean": "8595612013613",
-        "ean_raw": "8595612013613",
-        "sku": "390039",
-        "name": "ATP Nutrition Skimmed Milk High Protein Low Fat 300 g Sušené odtučněné mléko"
-      },
-      {
-        "feed": "dafit",
-        "ean": "8595612013613",
-        "ean_raw": "8595612013613",
-        "sku": "408423",
-        "name": "ATP Nutrition Skimmed Milk High Protein Low Fat 300 g Sušené odtučněné mléko"
-      }
-    ]
-  },
-  {
     "ean": "8595612013675",
     "feeds": [
       "dafit",
@@ -47642,66 +47540,6 @@
         "ean_raw": "8595612013736",
         "sku": "27977",
         "name": "ATP Pure Erythritol Sweetener - 750g"
-      }
-    ]
-  },
-  {
-    "ean": "8595612014009",
-    "feeds": [
-      "dafit"
-    ],
-    "occurrences": 2,
-    "products": [
-      {
-        "feed": "dafit",
-        "ean": "8595612014009",
-        "ean_raw": "8595612014009",
-        "sku": "396163",
-        "name": "ATP Vitality Ginger Extract + Vitamin C 90 tob"
-      },
-      {
-        "feed": "dafit",
-        "ean": "8595612014009",
-        "ean_raw": "8595612014009",
-        "sku": "406594",
-        "name": "ATP Vitality Ginger Extract + Vitamin C 90 tob"
-      }
-    ]
-  },
-  {
-    "ean": "8595612014627",
-    "feeds": [
-      "dafit"
-    ],
-    "occurrences": 4,
-    "products": [
-      {
-        "feed": "dafit",
-        "ean": "8595612014627",
-        "ean_raw": "8595612014627",
-        "sku": "402375",
-        "name": "ATP Vitality K2 MK-7 200µg 90 tob"
-      },
-      {
-        "feed": "dafit",
-        "ean": "8595612014627",
-        "ean_raw": "8595612014627",
-        "sku": "405606",
-        "name": "ATP Vitality K2 MK-7 200µg 90 tob"
-      },
-      {
-        "feed": "dafit",
-        "ean": "8595612014627",
-        "ean_raw": "8595612014627",
-        "sku": "406603",
-        "name": "ATP Vitality K2 MK-7 200µg 90 tob"
-      },
-      {
-        "feed": "dafit",
-        "ean": "8595612014627",
-        "ean_raw": "8595612014627",
-        "sku": "410479",
-        "name": "ATP Vitality K2 MK-7 200µg 90 tob"
       }
     ]
   },
