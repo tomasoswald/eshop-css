@@ -9510,6 +9510,30 @@
     ]
   },
   {
+    "ean": "5060751999300",
+    "feeds": [
+      "dafit",
+      "gymbeam"
+    ],
+    "occurrences": 2,
+    "products": [
+      {
+        "feed": "dafit",
+        "ean": "5060751999300",
+        "ean_raw": "5060751999300",
+        "sku": "409957",
+        "name": "Optimum Nutrition Electrolyte Powder orange 264 g"
+      },
+      {
+        "feed": "gymbeam",
+        "ean": "5060751999300",
+        "ean_raw": "5060751999300",
+        "sku": "125484",
+        "name": "Electrolyte powder - Optimum Nutrition pomeranč"
+      }
+    ]
+  },
+  {
     "ean": "5601203151121",
     "feeds": [
       "dafit",
@@ -27934,30 +27958,6 @@
     ]
   },
   {
-    "ean": "857839006983",
-    "feeds": [
-      "gymbeam",
-      "kulturistika"
-    ],
-    "occurrences": 2,
-    "products": [
-      {
-        "feed": "kulturistika",
-        "ean": "857839006983",
-        "ean_raw": "857839006983",
-        "sku": "7598",
-        "name": "Nutrex Lipo 6 Black - 120 kapslí"
-      },
-      {
-        "feed": "gymbeam",
-        "ean": "857839006983",
-        "ean_raw": "857839006983",
-        "sku": "139",
-        "name": "Lipo 6 Black - Nutrex bez příchuti 120 kaps."
-      }
-    ]
-  },
-  {
     "ean": "8583130036122",
     "feeds": [
       "gymbeam",
@@ -32952,30 +32952,6 @@
         "ean_raw": "8594158030399",
         "sku": "86266",
         "name": "Kandovaný zázvor - Wolfberry"
-      }
-    ]
-  },
-  {
-    "ean": "8594158032119",
-    "feeds": [
-      "gymbeam",
-      "kulturistika"
-    ],
-    "occurrences": 2,
-    "products": [
-      {
-        "feed": "kulturistika",
-        "ean": "8594158032119",
-        "ean_raw": "8594158032119",
-        "sku": "25913",
-        "name": "Wolfberry Ghí - 1000ml"
-      },
-      {
-        "feed": "gymbeam",
-        "ean": "8594158032119",
-        "ean_raw": "8594158032119",
-        "sku": "33082",
-        "name": "Ghi - Wolfberry"
       }
     ]
   },

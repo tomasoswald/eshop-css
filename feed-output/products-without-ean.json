@@ -46455,13 +46455,6 @@
     "feed": "gymbeam",
     "ean": "",
     "ean_raw": "",
-    "sku": "126818",
-    "name": "Breakfast Arc - GymBeam"
-  },
-  {
-    "feed": "gymbeam",
-    "ean": "",
-    "ean_raw": "",
     "sku": "129491",
     "name": "Blueprint Protein & Longevity Duo - GymBeam + dárek"
   },
@@ -46485,12 +46478,5 @@
     "ean_raw": "",
     "sku": "129527",
     "name": "Gym Box by Bryan Johnson - GymBeam + dárek"
-  },
-  {
-    "feed": "gymbeam",
-    "ean": "",
-    "ean_raw": "",
-    "sku": "126812",
-    "name": "Chocomaxxing - GymBeam"
   }
 ]
