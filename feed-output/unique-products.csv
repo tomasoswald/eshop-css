@@ -234,6 +234,7 @@
 191169564776,Pánské šortky Tech Graphic Black - Under Armour černá L,47320,gymbeam,gymbeam,1
 191169564783,Pánské šortky Tech Graphic Black - Under Armour černá XL,47323,gymbeam,gymbeam,1
 191169564790,Pánské šortky Tech Graphic Black - Under Armour černá XXL,60598,gymbeam,gymbeam,1
+192007029327,Pánské Tričko Tech 2.0 1/2 Zip Black - Under Armour černá XL,80590,gymbeam,gymbeam,1
 192007420643,Tričko Sportstyle Left Chest SS Černá - Under Armour černá S,30085,gymbeam,gymbeam,1
 192810742208,Tričko Unstoppable Knit Tee Black - Under Armour černá S,31909,gymbeam,gymbeam,1
 192810742673,Tričko Unstoppable Knit Tee Šedé - Under Armour šedá S,31894,gymbeam,gymbeam,1
@@ -1395,7 +1396,6 @@
 4251087181854,Legal Power Tepláky 6202-405 šedá L,50478,dafit,dafit,1
 4251087181861,Legal Power Tepláky 6202-405 šedá XXL,50479,dafit,dafit,1
 4251087181878,Legal Power Tepláky 6202-405 šedá XXL,50480,dafit,dafit,1
-4251087181908,Legal Power Tepláky 6202-405 vínová M,335331,dafit,dafit,1
 4251087181960,Legal Power Tepláky 6202-405 bílá M,50492,dafit,dafit,1
 4251087181977,Legal Power Tepláky 6202-405 bílá L,50491,dafit,dafit,1
 4251087181984,Legal Power Tepláky 6202-405 bílá XL,50490,dafit,dafit,1
@@ -1479,6 +1479,7 @@
 4251087199835,Legal Power Tepláky 6202-405 vínová XXL,335334,dafit,dafit,1
 4251087199842,Legal Power Tepláky 6202-405 vínová XL,335333,dafit,dafit,1
 4251087199859,Legal Power Tepláky 6202-405 vínová L,335332,dafit,dafit,1
+4251087199866,Legal Power Tepláky 6202-405 vínová M,335331,dafit,dafit,1
 4251650800991,"Best Body Professional EAA powder 450g - jahoda, kiwi",22621,kulturistika,kulturistika,1
 4251650802254,Mammut Whey protein 3000g - vanilka,23310,kulturistika,kulturistika,1
 4251650802261,Mammut Whey protein 3000g - čokoláda,23333,kulturistika,kulturistika,1
@@ -2967,7 +2968,7 @@
 5060751997443,Optimum Nutrition 100% Whey Gold Standard chocolate peanut butter 480 g,400251,dafit,dafit|gymbeam,2
 5060751997788,Optimum Creatine Powder - 187g,8849,kulturistika,kulturistika,1
 5060751998044,Optimum Nutrition Electrolyte Powder lemon 264 g,400263,dafit,dafit,1
-5060751998051,Optimum Nutrition Electrolyte Powder forest berries 264 g,400264,dafit,dafit|gymbeam,2
+5060751998051,Optimum Nutrition Electrolyte Powder forest berries 264 g,400264,dafit,dafit,1
 5060751998082,"Optimum Nutrition Micronised Creatine Powder blue raspberry 247,5 g",404342,dafit,dafit|gymbeam,2
 5060751998099,Optimum Nutrition Micronised Creatine Powder blue raspberry 360 g,400265,dafit,dafit|gymbeam,2
 5060751998105,"Optimum Nutrition Micronised Creatine Powder fruit punch 247,5 g",400267,dafit,dafit|gymbeam,2
@@ -2999,7 +3000,7 @@
 5060751999263,Clear Protein - Optimum Nutrition dark berry,125460,gymbeam,gymbeam,1
 5060751999270,Clear Protein - Optimum Nutrition broskev,125463,gymbeam,gymbeam,1
 5060751999294,Mikronizovaný kreatin monohydrát - Optimum Nutrition ovocný punč,125505,gymbeam,gymbeam,1
-5060751999300,Optimum Nutrition Electrolyte Powder orange 264 g,409957,dafit,dafit,1
+5060751999300,Optimum Nutrition Electrolyte Powder orange 264 g,409957,dafit,dafit|gymbeam,2
 5060763890411,Dorian Yates Blood and Guts 380g - vodní meloun,18704,kulturistika,kulturistika,1
 5060763890428,Dorian Yates Blood and Guts 380g - jahoda,18703,kulturistika,kulturistika,1
 5060763890435,Dorian Yates Blood and Guts 380g - borůvka,18697,kulturistika,kulturistika,1
@@ -3520,7 +3521,6 @@
 5903246229806,OstroVit Vitamin C 1000mg - 120 tablet,58233,kulturistika,kulturistika,1
 5903260900125,Ashwagandha - ActivLab 60 kaps.,43198,gymbeam,gymbeam,1
 5903260900149,Kudzu - ActivLab 60 kaps.,43291,gymbeam,gymbeam,1
-5903260900965,Maca - ActivLab 60 kaps.,43117,gymbeam,gymbeam,1
 5903641000956,MARBO Žebřiny MH-U204,57419,kulturistika,kulturistika,1
 5903641001175,MARBO Variabilní posilovací lavice MH-L114 2.0,15124,kulturistika,kulturistika,1
 5903641001571,MARBO Sport Hyperextenze MH-L116 2.0,25952,kulturistika,kulturistika,1
@@ -3762,7 +3762,6 @@
 59073688140946,Hot Sport Drink - Activlab grapefruit,84346,gymbeam,gymbeam,1
 5907368814100,Hot Sport Drink - Activlab citrón,5589,gymbeam,gymbeam,1
 59073688141006,Hot Sport Drink - Activlab citrón,84349,gymbeam,gymbeam,1
-5907368814728,Tribuactiv B6 - ActivLab bez příchuti 90 kaps.,6447,gymbeam,gymbeam,1
 5907368821894,Arthreo Free - ActivLab 60 kaps.,42901,gymbeam,gymbeam,1
 5907368823980,Caffeine Power - ActivLab bez příchuti 60 kaps.,3162,gymbeam,gymbeam,1
 5907368825854,Thermo Shape Hydro Off - ActivLab 60 kaps.,43141,gymbeam,gymbeam,1
@@ -8365,8 +8364,6 @@
 8586022212499,Lipozomální Multivitamín - GymBeam 60 kaps.,49309,gymbeam,gymbeam,1
 8586022212512,Proteinová tyčinka BIO Vegan Bar - VanaVita kakao a kokos,49804,gymbeam,gymbeam,1
 85860222125123,Proteinová tyčinka BIO Vegan Bar - VanaVita kakao a kokos,126713,gymbeam,gymbeam,1
-8586022212529,Proteinová tyčinka BIO Vegan Bar - VanaVita sour cherry,49807,gymbeam,gymbeam,1
-85860222125293,Proteinová tyčinka BIO Vegan Bar - VanaVita sour cherry,126716,gymbeam,gymbeam,1
 8586022212550,Lyofilizované banány - GymBeam,48844,gymbeam,gymbeam,1
 8586022212567,BIO Dýňový olej - VanaVita,48709,gymbeam,gymbeam,1
 8586022212574,Akupresurní podložka Black - GymBeam černá,48724,gymbeam,gymbeam,1
@@ -9212,6 +9209,7 @@
 8586024626072,Dámské tílko Limitless Aquamarine - GymBeam modrá M,78772,gymbeam,gymbeam,1
 8586024626089,Dámské tílko Limitless Aquamarine - GymBeam modrá S,78775,gymbeam,gymbeam,1
 8586024626096,Dámské tílko Limitless Aquamarine - GymBeam modrá XS,78778,gymbeam,gymbeam,1
+8586024626201,Dámská mikina se zipem Limitless Aquamarine - GymBeam modrá S,78529,gymbeam,gymbeam,1
 8586024626348,Dámská mikina se zipem Limitless Cinnamon - GymBeam oranžová XS,78511,gymbeam,gymbeam,1
 8586024626355,Dámská mikina se zipem Limitless Cinnamon - GymBeam oranžová S,78508,gymbeam,gymbeam,1
 8586024626362,Dámská mikina se zipem Limitless Cinnamon - GymBeam oranžová M,78505,gymbeam,gymbeam,1
@@ -9256,6 +9254,7 @@
 8586024626768,Dámské tepláky Limitless Hot Red - GymBeam červená XXL,80380,gymbeam,gymbeam,1
 8586024626775,Dámské tepláky Limitless Lavender - GymBeam fialová XXL,80383,gymbeam,gymbeam,1
 8586024626782,Dámské legíny Limitless Black - GymBeam černá XXL,80386,gymbeam,gymbeam,1
+8586024626799,Dámské legíny Limitless Eucalypt - GymBeam zelená XXL,80389,gymbeam,gymbeam,1
 8586024626805,Dámské legíny Limitless Hot Red - GymBeam červená XXL,80392,gymbeam,gymbeam,1
 8586024626829,Dámská Longline mikina Limitless Black - GymBeam černá XXL,80398,gymbeam,gymbeam,1
 8586024626836,Dámská Longline mikina Limitless Eucalypt - GymBeam zelená XXL,80401,gymbeam,gymbeam,1
@@ -9515,8 +9514,6 @@
 8586025604147,Dámské tričko Stronger Together Black - GymBeam černá S,77419,gymbeam,gymbeam,1
 8586025604154,Dámské tričko Stronger Together Black - GymBeam černá M,77416,gymbeam,gymbeam,1
 8586025604161,Dámské tričko Stronger Together Black - GymBeam černá L,77413,gymbeam,gymbeam,1
-8586025604178,Dámské tričko Stronger Together Black - GymBeam černá XL,77410,gymbeam,gymbeam,1
-8586025604185,Dámské tričko Stronger Together Black - GymBeam černá XXL,77407,gymbeam,gymbeam,1
 8586025604215,Pánské legíny Essential black - STRIX černá S,54634,gymbeam,gymbeam,1
 8586025604376,Šortky Embossed Emerald - STRIX zelená S,75415,gymbeam,gymbeam,1
 8586025604390,Šortky Embossed Midnight Blue - STRIX modrá S,75454,gymbeam,gymbeam,1
@@ -9704,7 +9701,6 @@
 8586025607209,Mikina PRO Hoodie Sand - GymBeam cream L,38263,gymbeam,gymbeam,1
 8586025607216,Mikina PRO Hoodie Sand - GymBeam cream M,38260,gymbeam,gymbeam,1
 8586025607223,Mikina PRO Hoodie Sand - GymBeam cream S,38257,gymbeam,gymbeam,1
-8586025607247,Mikina PRO Hoodie Sand - GymBeam cream XXL,38269,gymbeam,gymbeam,1
 8586025607254,Mikina PRO Hoodie White - GymBeam bílá L,52885,gymbeam,gymbeam,1
 8586025607261,Mikina PRO Hoodie White - GymBeam bílá M,52882,gymbeam,gymbeam,1
 8586025607278,Mikina PRO Hoodie White - GymBeam bílá S,52879,gymbeam,gymbeam,1
@@ -10315,7 +10311,6 @@
 8586025619936,Dámské tričko Cropped Limitless Lavender - GymBeam fialová L,77008,gymbeam,gymbeam,1
 8586025619943,Dámské tričko Cropped Limitless Lavender - GymBeam fialová XL,80743,gymbeam,gymbeam,1
 8586025619950,Dámské tričko Cropped Limitless Hot Red - GymBeam červená XS,76987,gymbeam,gymbeam,1
-8586025619967,Dámské tričko Cropped Limitless Hot Red - GymBeam červená S,76984,gymbeam,gymbeam,1
 8586025619974,Dámské tričko Cropped Limitless Hot Red - GymBeam červená M,76981,gymbeam,gymbeam,1
 8586025619981,Dámské tričko Cropped Limitless Hot Red - GymBeam červená L,76978,gymbeam,gymbeam,1
 8586025620017,Dámské tričko Cropped Limitless Eucalypt - GymBeam zelená XS,77002,gymbeam,gymbeam,1
@@ -10339,7 +10334,6 @@
 8586025620246,Sportovní podprsenka Mesh Panel black - GymBeam černá XS,66637,gymbeam,gymbeam,1
 8586025620253,Dámské legíny Mesh Panel pink - GymBeam růžová XL,66994,gymbeam,gymbeam,1
 8586025620260,Sportovní podprsenka Mesh Panel grey - GymBeam šedá L,66679,gymbeam,gymbeam,1
-8586025620277,Dámské legíny Mesh Panel olive - GymBeam zelená XS,67000,gymbeam,gymbeam,1
 8586025620284,Sportovní podprsenka Mesh Panel grey - GymBeam šedá M,66676,gymbeam,gymbeam,1
 8586025620314,Sportovní podprsenka Mesh Panel grey - GymBeam šedá S,66673,gymbeam,gymbeam,1
 8586025620321,Sportovní podprsenka Mesh Panel grey - GymBeam šedá XL,66682,gymbeam,gymbeam,1
@@ -11210,7 +11204,6 @@
 8586026388916,Kompresní šortky Mid Blue - GymBeam modrá M,95842,gymbeam,gymbeam,1
 8586026388930,Kompresní šortky Mid Blue - GymBeam modrá L,95839,gymbeam,gymbeam,1
 8586026388947,Kompresní legíny Mid Blue - GymBeam modrá S,95803,gymbeam,gymbeam,1
-8586026388954,Kompresní tričko s dlouhým rukávem High Blue - GymBeam modrá XXL,95938,gymbeam,gymbeam,1
 8586026388961,Kompresní legíny Mid Blue - GymBeam modrá M,95800,gymbeam,gymbeam,1
 8586026388978,Kompresní šortky Mid Blue - GymBeam modrá XL,95836,gymbeam,gymbeam,1
 8586026388985,Kompresní šortky Mid Blue - GymBeam modrá XXL,95833,gymbeam,gymbeam,1
@@ -11734,6 +11727,7 @@
 8586026897609,Sportovní podprsenka String Essence Black - GymBeam černá XS,102481,gymbeam,gymbeam,1
 8586026897616,Sportovní podprsenka String Essence Black - GymBeam černá S,102484,gymbeam,gymbeam,1
 8586026897623,Sportovní podprsenka String Essence Black - GymBeam černá M,102487,gymbeam,gymbeam,1
+8586026897630,Sportovní podprsenka String Essence Black - GymBeam černá L,102490,gymbeam,gymbeam,1
 8586026897647,Sportovní podprsenka String Essence Black - GymBeam černá XL,102493,gymbeam,gymbeam,1
 8586026897654,Sportovní podprsenka String Essence Denim Blue - GymBeam modrá XS,102499,gymbeam,gymbeam,1
 8586026897661,Sportovní podprsenka String Essence Denim Blue - GymBeam modrá S,102502,gymbeam,gymbeam,1
@@ -12676,7 +12670,6 @@
 8586027394824,Sportovní podprsenka Grace Black - BeastPink černá XL,106588,gymbeam,gymbeam,1
 8586027394831,Dámské tílko Grace Purple - BeastPink fialová XS,106594,gymbeam,gymbeam,1
 8586027394954,Dámské šortky Grace Purple - BeastPink fialová XS,106837,gymbeam,gymbeam,1
-8586027394961,Dámské šortky Grace Purple - BeastPink fialová S,106840,gymbeam,gymbeam,1
 8586027394992,Dámské šortky Grace Purple - BeastPink fialová XL,106849,gymbeam,gymbeam,1
 8586027395036,Dámské šortky Grace Granite - BeastPink modrá M,106879,gymbeam,gymbeam,1
 8586027395043,Dámské šortky Grace Granite - BeastPink modrá L,106882,gymbeam,gymbeam,1
@@ -13223,7 +13216,6 @@
 8586027402390,Pánské běžecké triko Pulse X Green - GymBeam zelená XXL,107320,gymbeam,gymbeam,1
 8586027402406,Pánské běžecké triko Pulse X Black - GymBeam černá S,107530,gymbeam,gymbeam,1
 8586027402413,Pánské běžecké triko Pulse X Black - GymBeam černá M,107533,gymbeam,gymbeam,1
-8586027402420,Pánské běžecké triko Pulse X Black - GymBeam černá L,107536,gymbeam,gymbeam,1
 8586027402437,Pánské běžecké triko Pulse X Black - GymBeam černá XL,107539,gymbeam,gymbeam,1
 8586027402444,Pánské běžecké triko Pulse X Black - GymBeam černá XXL,107542,gymbeam,gymbeam,1
 8586027402451,Kšiltovka Dad Cap Black - GymBeam černá UNI,105751,gymbeam,gymbeam,1
@@ -13388,7 +13380,6 @@
 8586027404837,Dámské tričko GymBabe Cream - GymBeam cream M,111808,gymbeam,gymbeam,1
 8586027404844,Dámské tričko GymBabe Cream - GymBeam cream L,111811,gymbeam,gymbeam,1
 8586027404851,Dámské tričko GymBabe Cherrybloom - GymBeam růžová XS,111817,gymbeam,gymbeam,1
-8586027404868,Dámské tričko GymBabe Cherrybloom - GymBeam růžová S,111820,gymbeam,gymbeam,1
 8586027404875,Dámské tričko GymBabe Cherrybloom - GymBeam růžová M,111823,gymbeam,gymbeam,1
 8586027404974,Dámská mikina Base Cloud - GymBeam šedá XS,111862,gymbeam,gymbeam,1
 8586027404981,Dámská mikina Base Cloud - GymBeam šedá S,111865,gymbeam,gymbeam,1
@@ -14531,7 +14522,6 @@
 8586028132746,Dámská bunda Prime Haze - GymBeam růžová L,114499,gymbeam,gymbeam,1
 8586028132753,Dámská bunda Prime Haze - GymBeam růžová XL,114502,gymbeam,gymbeam,1
 8586028132760,Dámská bunda Prime Haze - GymBeam růžová XXL,114505,gymbeam,gymbeam,1
-8586028132777,Dámská bunda Prime Black - GymBeam černá XS,114511,gymbeam,gymbeam,1
 8586028132784,Dámská bunda Prime Black - GymBeam černá S,114514,gymbeam,gymbeam,1
 8586028132791,Dámská bunda Prime Black - GymBeam černá M,114517,gymbeam,gymbeam,1
 8586028132807,Dámská bunda Prime Black - GymBeam černá L,114520,gymbeam,gymbeam,1
@@ -17331,8 +17321,6 @@
 8588007130040,Magnézium citrát - GymBeam bez příchuti,28282,gymbeam,gymbeam,1
 8588007130057,Kreatin HCl - GymBeam bez příchuti 120 kaps.,28081,gymbeam,gymbeam,1
 8588007130071,GABA - GymBeam bez příchuti 120 kaps.,28084,gymbeam,gymbeam,1
-8588007130279,Proteinová tyčinka PureBar - GymBeam cookies & cream,28688,gymbeam,gymbeam,1
-8588007130286,Proteinová tyčinka PureBar - GymBeam cookies & cream,28871,gymbeam,gymbeam,1
 8588007130293,Bcaa 4:1:1 Instant - GymBeam pomeranč,28214,gymbeam,gymbeam,1
 8588007130309,Bcaa 4:1:1 Instant - GymBeam pomeranč,28212,gymbeam,gymbeam,1
 8588007130316,Bcaa 4:1:1 Instant - GymBeam zelené jablko,28215,gymbeam,gymbeam,1
@@ -21104,7 +21092,7 @@
 8595612010667,ATP Vitality Multivitamin 90 tbl,347830,dafit,dafit|kulturistika,2
 8595612010674,ATP Vitality Multi Vitamin Forte 60 tbl,347828,dafit,dafit|kulturistika,2
 8595612010681,ATP Vitality Glucosamin Chondroitin 100 tob,347820,dafit,dafit|kulturistika,2
-8595612010698,ATP Vitality Gelatina Caps 100 tob,347825,dafit,dafit|kulturistika,2
+8595612010698,ATP Vitality Gelatina Caps 100 tob,347825,dafit,dafit|kulturistika,3
 8595612010742,ATP Vitality Vitamin C 600 mg 90 tob,347819,dafit,dafit,1
 8595612010759,ATP Vitality Vitamin C 500 mg Fruity Tabs - 60 tablet,19411,kulturistika,kulturistika,1
 8595612010780,ATP Vitality Vitamin D3 60 tob,347829,dafit,dafit|kulturistika,2
@@ -21168,7 +21156,7 @@
 8595612013583,ATP Nutrition High Protein Milk Crispies 250 g,390041,dafit,dafit,1
 8595612013590,ATP Nutrition Milk Protein 85% Lactose Free 750 g,390040,dafit,dafit,1
 8595612013606,ATP Nutrition Skimmed Milk High Protein Low Fat 750 g Sušené odtučněné mléko,390037,dafit,dafit,1
-8595612013613,ATP Nutrition Skimmed Milk High Protein Low Fat 300 g Sušené odtučněné mléko,390039,dafit,dafit,1
+8595612013613,ATP Nutrition Skimmed Milk High Protein Low Fat 300 g Sušené odtučněné mléko,390039,dafit,dafit,2
 8595612013620,ATP Nutrition Creatine + EAA + Citicoline red blood orange 400 g,391339,dafit,dafit,1
 8595612013637,ATP Nutrition EAA 360 g passion fruit,391183,dafit,dafit,1
 8595612013644,ATP Nutrition EAA 360 g pomeranč mango,391184,dafit,dafit,1
@@ -21203,7 +21191,7 @@
 8595612013972,ATP Nutrition Hericium Lion´s Extract 180 tob,396167,dafit,dafit,1
 8595612013989,ATP Nutrition Volcano Phase II. 120 tob,396046,dafit,dafit,1
 8595612013996,ATP Nutrition Tribuherb 120 tob,396089,dafit,dafit,1
-8595612014009,ATP Vitality Ginger Extract + Vitamin C 90 tob,396163,dafit,dafit,1
+8595612014009,ATP Vitality Ginger Extract + Vitamin C 90 tob,396163,dafit,dafit,2
 8595612014016,ATP Vitality Berberine Forte 90 tob,396165,dafit,dafit,1
 8595612014023,ATP Vitality ALA 500 mg + B6 90 tob,396160,dafit,dafit,1
 8595612014030,ATP Vitality Beta Carotene Forte 90 tob,403268,dafit,dafit,1
@@ -21232,7 +21220,7 @@
 8595612014573,ATP Vitality Premium Rice Protein 1000 g pistácie,399858,dafit,dafit,1
 8595612014580,ATP Vitality Premium Rice Protein 1000 g cappuccino,399860,dafit,dafit,1
 8595612014610,ATP Vitality Cordyceps Prime 90 tob,402534,dafit,dafit,1
-8595612014627,ATP Vitality K2 MK-7 200µg 90 tob,402375,dafit,dafit,1
+8595612014627,ATP Vitality K2 MK-7 200µg 90 tob,402375,dafit,dafit,4
 8595612014634,ATP Vitality DigeZyme + BioPerine 90 tob,402535,dafit,dafit,1
 8595612014696,ATP Nutrition Clear Whey Isolate 90% 550 g pomelo marshmallow,401964,dafit,dafit,1
 8595612014702,ATP Nutrition Clear Whey Isolate 90% 550 g cherry lollipop,401961,dafit,dafit,1
