@@ -2166,30 +2166,6 @@
     ]
   },
   {
-    "ean": "4260121347538",
-    "feeds": [
-      "gymbeam",
-      "kulturistika"
-    ],
-    "occurrences": 2,
-    "products": [
-      {
-        "feed": "kulturistika",
-        "ean": "4260121347538",
-        "ean_raw": "4260121347538",
-        "sku": "23397",
-        "name": "Mammut XXL Booster 500g - pomeranč, marakuja"
-      },
-      {
-        "feed": "gymbeam",
-        "ean": "4260121347538",
-        "ean_raw": "4260121347538",
-        "sku": "56716",
-        "name": "XXL Booster - Mammut Nutrition pomeranč marakuja"
-      }
-    ]
-  },
-  {
     "ean": "4260121347750",
     "feeds": [
       "gymbeam",
@@ -9458,30 +9434,6 @@
         "ean_raw": "5060751999171",
         "sku": "122008",
         "name": "Protein 100% Whey Gold Standard - Optimum Nutrition čokoláda lískový oříšek"
-      }
-    ]
-  },
-  {
-    "ean": "5060751999300",
-    "feeds": [
-      "dafit",
-      "gymbeam"
-    ],
-    "occurrences": 2,
-    "products": [
-      {
-        "feed": "dafit",
-        "ean": "5060751999300",
-        "ean_raw": "5060751999300",
-        "sku": "409957",
-        "name": "Optimum Nutrition Electrolyte Powder orange 264 g"
-      },
-      {
-        "feed": "gymbeam",
-        "ean": "5060751999300",
-        "ean_raw": "5060751999300",
-        "sku": "125484",
-        "name": "Electrolyte powder - Optimum Nutrition pomeranč"
       }
     ]
   },
@@ -32544,30 +32496,6 @@
         "ean_raw": "8594073177360",
         "sku": "3177",
         "name": "Proteinová tyčinka Deluxe 60 g - Nutrend čokoládový sacher"
-      }
-    ]
-  },
-  {
-    "ean": "8594073177377",
-    "feeds": [
-      "gymbeam",
-      "kulturistika"
-    ],
-    "occurrences": 2,
-    "products": [
-      {
-        "feed": "kulturistika",
-        "ean": "8594073177377",
-        "ean_raw": "8594073177377",
-        "sku": "2741",
-        "name": "Nutrend Deluxe Protein Bar 60g - jahodový cheesecake"
-      },
-      {
-        "feed": "gymbeam",
-        "ean": "8594073177377",
-        "ean_raw": "8594073177377",
-        "sku": "3179",
-        "name": "Proteinová tyčinka Deluxe 60 g - Nutrend jahodový cheesecake"
       }
     ]
   },
